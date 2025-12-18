@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Online - Kavin Cafe | Authentic Indian Food Delivery in Coimbatore</title>
+    <meta name="description" content="Order authentic Indian cuisine online from Kavin Cafe. Fast delivery across Delhi with traditional flavors preserved. Group orders, loyalty rewards, and real-time tracking available." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fkavincafe9927back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.6"></script>
+</head>
+<body class="bg-background font-inter text-text-primary">
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-primary-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-10 w-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="#D2691E" stroke="#8B4513" stroke-width="2"/>
+                            <text x="20" y="26" text-anchor="middle" class="fill-white font-playfair font-bold text-lg">KC</text>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <h1 class="font-playfair font-bold text-xl text-primary-600">Kavin Cafe</h1>
+                        <p class="text-xs text-text-secondary">Tamil Cultural Dining</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="homepage.html" class="text-text-secondary hover:text-primary-600 transition-organic">Home</a>
+                        <a href="menu_experience.html" class="text-text-secondary hover:text-primary-600 transition-organic">Menu</a>
+                        <a href="reservation_portal.html" class="text-text-secondary hover:text-primary-600 transition-organic">Reservations</a>
+                        <a href="cultural_events.html" class="text-text-secondary hover:text-primary-600 transition-organic">Events</a>
+                        <a href="order_online.html" class="text-primary-600 font-medium border-b-2 border-primary-600 pb-1">Order Online</a>
+                        <a href="private_dining.html" class="text-text-secondary hover:text-primary-600 transition-organic">Private Dining</a>
+                    </div>
+                </div>
+
+                <!-- Cart Icon -->
+                <div class="flex items-center space-x-4">
+                    <button id="cart-toggle" class="relative p-2 text-text-secondary hover:text-primary-600 transition-organic">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-1.5 6M7 13l-1.5-6m0 0h15M17 21a2 2 0 100-4 2 2 0 000 4zM9 21a2 2 0 100-4 2 2 0 000 4z"/>
+                        </svg>
+                        <span id="cart-count" class="absolute -top-1 -right-1 bg-primary-600 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">3</span>
+                    </button>
+
+                    <!-- Mobile menu button -->
+                    <div class="md:hidden">
+                        <button type="button" class="text-text-secondary hover:text-primary-600 focus:outline-none focus:text-primary-600" onclick="toggleMobileMenu()">
+                            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-background border-t border-primary-100">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="homepage.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Home</a>
+                <a href="menu_experience.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Menu</a>
+                <a href="reservation_portal.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Reservations</a>
+                <a href="cultural_events.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Events</a>
+                <a href="order_online.html" class="block px-3 py-2 text-primary-600 font-medium bg-primary-50 rounded-md">Order Online</a>
+                <a href="private_dining.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Private Dining</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-20 pb-12 bg-gradient-to-br from-primary-50 to-accent-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8">
+                <h1 class="font-playfair text-4xl md:text-5xl font-bold text-text-primary mb-4">
+                    Authentic Flavors
+                    <span class="text-primary-600">Delivered Fresh</span>
+                </h1>
+                <p class="text-xl text-text-secondary max-w-2xl mx-auto font-crimson">
+                    Experience Kavin Cafe's signature dishes in the comfort of your home. Traditional recipes, premium packaging, and Coimbatore-wide delivery.
+                </p>
+            </div>
+
+            <!-- Delivery Info Bar -->
+            <div class="bg-white rounded-xl shadow-warm p-6 max-w-4xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="flex items-center">
+                        <div class="bg-success-100 p-3 rounded-lg mr-4">
+                            <svg class="w-6 h-6 text-success-600" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-text-primary">Free Delivery</h3>
+                            <p class="text-sm text-text-secondary">Orders above ₹500</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="bg-primary-100 p-3 rounded-lg mr-4">
+                            <svg class="w-6 h-6 text-primary-600" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/>
+                                <path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-text-primary">30-45 Minutes</h3>
+                            <p class="text-sm text-text-secondary">Average delivery time</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="bg-accent-100 p-3 rounded-lg mr-4">
+                            <svg class="w-6 h-6 text-accent-600" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-text-primary">Premium Packaging</h3>
+                            <p class="text-sm text-text-secondary">Flavors preserved</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Address & Filters Section -->
+    <section class="py-8 bg-background sticky top-16 z-40 border-b border-primary-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+                <!-- Address Selection -->
+                <div class="flex items-center space-x-4">
+                    <div class="flex items-center bg-white rounded-lg shadow-warm px-4 py-2 min-w-0 flex-1 lg:flex-initial lg:w-80">
+                        <svg class="w-5 h-5 text-primary-600 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                        </svg>
+                        <div class="min-w-0 flex-1">
+                            <p class="text-sm font-medium text-text-primary truncate">Neelambur</p>
+                            <p class="text-xs text-text-secondary truncate">Coimbatore - 641062</p>
+                        </div>
+                        <button class="text-primary-600 hover:text-primary-700 ml-2 flex-shrink-0">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Filters -->
+                <div class="flex items-center space-x-3 overflow-x-auto pb-2 lg:pb-0">
+                    <button class="filter-btn active bg-primary-600 text-white px-4 py-2 rounded-lg font-medium whitespace-nowrap" data-filter="all">
+                        All Items
+                    </button>
+                    <button class="filter-btn bg-white text-text-secondary hover:text-primary-600 px-4 py-2 rounded-lg font-medium whitespace-nowrap border border-primary-100" data-filter="veg">
+                        <span class="inline-block w-3 h-3 bg-success-500 rounded-sm mr-2"></span>
+                        Vegetarian
+                    </button>
+                    <button class="filter-btn bg-white text-text-secondary hover:text-primary-600 px-4 py-2 rounded-lg font-medium whitespace-nowrap border border-primary-100" data-filter="bestseller">
+                        ⭐ Bestsellers
+                    </button>
+                    <button class="filter-btn bg-white text-text-secondary hover:text-primary-600 px-4 py-2 rounded-lg font-medium whitespace-nowrap border border-primary-100" data-filter="combo">
+                        🍽️ Combos
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Categories -->
+    <section class="py-12 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+                <!-- Sidebar Categories -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white rounded-xl shadow-warm p-6 sticky top-32">
+                        <h3 class="font-playfair text-xl font-bold text-text-primary mb-4">Categories</h3>
+                        <nav class="space-y-2">
+                            <a href="#starters" class="category-link active flex items-center px-3 py-2 rounded-lg bg-primary-50 text-primary-600 font-medium">
+                                <span class="mr-3">🥗</span>
+                                Starters & Appetizers
+                            </a>
+                            <a href="#mains" class="category-link flex items-center px-3 py-2 rounded-lg text-text-secondary hover:bg-primary-50 hover:text-primary-600 transition-organic">
+                                <span class="mr-3">🍛</span>
+                                Main Course
+                            </a>
+                            <a href="#biryanis" class="category-link flex items-center px-3 py-2 rounded-lg text-text-secondary hover:bg-primary-50 hover:text-primary-600 transition-organic">
+                                <span class="mr-3">🍚</span>
+                                Biryanis & Rice
+                            </a>
+                            <a href="#breads" class="category-link flex items-center px-3 py-2 rounded-lg text-text-secondary hover:bg-primary-50 hover:text-primary-600 transition-organic">
+                                <span class="mr-3">🫓</span>
+                                Indian Breads
+                            </a>
+                            <a href="#desserts" class="category-link flex items-center px-3 py-2 rounded-lg text-text-secondary hover:bg-primary-50 hover:text-primary-600 transition-organic">
+                                <span class="mr-3">🍮</span>
+                                Desserts
+                            </a>
+                            <a href="#beverages" class="category-link flex items-center px-3 py-2 rounded-lg text-text-secondary hover:bg-primary-50 hover:text-primary-600 transition-organic">
+                                <span class="mr-3">🥤</span>
+                                Beverages
+                            </a>
+                        </nav>
+
+                        <!-- Popular Combos -->
+                        <div class="mt-8 p-4 bg-accent-50 rounded-lg border border-accent-200">
+                            <h4 class="font-semibold text-text-primary mb-2">💡 Popular Combo</h4>
+                            <p class="text-sm text-text-secondary mb-3">Butter Chicken + Naan + Rice + Dessert</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-lg font-bold text-primary-600">₹450</span>
+                                <button class="bg-primary-600 text-white px-3 py-1 rounded text-sm hover:bg-primary-700 transition-organic">
+                                    Add
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Items -->
+                <div class="lg:col-span-3">
+                    <!-- Starters Section -->
+                    <div id="starters" class="menu-section mb-12">
+                        <div class="flex items-center justify-between mb-6">
+                            <h2 class="font-playfair text-3xl font-bold text-text-primary">Starters & Appetizers</h2>
+                            <span class="text-sm text-text-secondary">8 items</span>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- Menu Item 1 -->
+                            <div class="menu-item bg-white rounded-xl shadow-warm overflow-hidden hover:shadow-warm-lg transition-organic" data-category="veg bestseller">
+                                <div class="relative">
+                                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Paneer Tikka" class="w-full h-48 object-cover" onerror="this.src='https://images.pexels.com/photos/5560763/pexels-photo-5560763.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                    <div class="absolute top-3 left-3 flex space-x-2">
+                                        <span class="bg-success-500 text-white px-2 py-1 rounded text-xs font-medium">
+                                            <span class="inline-block w-2 h-2 bg-white rounded-sm mr-1"></span>VEG
+                                        </span>
+                                        <span class="bg-accent-400 text-primary-900 px-2 py-1 rounded text-xs font-medium">BESTSELLER</span>
+                                    </div>
+                                    <div class="absolute top-3 right-3">
+                                        <button class="bg-white/90 backdrop-blur-sm p-2 rounded-full hover:bg-white transition-organic">
+                                            <svg class="w-4 h-4 text-text-secondary hover:text-error-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <div class="flex items-start justify-between mb-2">
+                                        <h3 class="font-playfair text-xl font-semibold text-text-primary">Paneer Tikka</h3>
+                                        <div class="flex items-center space-x-1">
+                                            <svg class="w-4 h-4 text-accent-400 fill-current" viewBox="0 0 24 24">
+                                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                            </svg>
+                                            <span class="text-sm text-text-secondary">4.5</span>
+                                        </div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mb-4 leading-relaxed">
+                                        Tender cottage cheese cubes marinated in aromatic spices and grilled to perfection in our traditional tandoor.
+                                    </p>
+                                    <div class="flex items-center justify-between mb-4">
+                                        <div class="flex items-center space-x-2">
+                                            <span class="text-2xl font-bold text-primary-600">₹320</span>
+                                            <span class="text-sm text-text-secondary line-through">₹380</span>
+                                        </div>
+                                        <span class="text-xs text-success-600 bg-success-50 px-2 py-1 rounded">16% OFF</span>
+                                    </div>
+                                    
+                                    <!-- Customization Options -->
+                                    <div class="mb-4">
+                                        <p class="text-sm font-medium text-text-primary mb-2">Spice Level:</p>
+                                        <div class="flex space-x-2">
+                                            <button class="spice-level active px-3 py-1 rounded text-xs border border-primary-600 bg-primary-50 text-primary-600" data-level="mild">Mild</button>
+                                            <button class="spice-level px-3 py-1 rounded text-xs border border-primary-200 text-text-secondary hover:border-primary-600 hover:text-primary-600" data-level="medium">Medium</button>
+                                            <button class="spice-level px-3 py-1 rounded text-xs border border-primary-200 text-text-secondary hover:border-primary-600 hover:text-primary-600" data-level="hot">Hot</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-center justify-between">
+                                        <div class="flex items-center space-x-3">
+                                            <button class="quantity-btn bg-primary-100 text-primary-600 w-8 h-8 rounded-full flex items-center justify-center hover:bg-primary-200 transition-organic" data-action="decrease">
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M19 13H5v-2h14v2z"/>
+                                                </svg>
+                                            </button>
+                                            <span class="quantity-display font-semibold text-text-primary min-w-[2rem] text-center">1</span>
+                                            <button class="quantity-btn bg-primary-100 text-primary-600 w-8 h-8 rounded-full flex items-center justify-center hover:bg-primary-200 transition-organic" data-action="increase">
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                        <button class="add-to-cart bg-primary-600 hover:bg-primary-700 text-white px-6 py-2 rounded-lg font-semibold transition-organic">
+                                            Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Menu Item 2 -->
+                            <div class="menu-item bg-white rounded-xl shadow-warm overflow-hidden hover:shadow-warm-lg transition-organic" data-category="nonveg">
+                                <div class="relative">
+                                    <img src="https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Chicken Seekh Kebab" class="w-full h-48 object-cover" onerror="this.src='https://images.pixabay.com/photos/2020/05/17/04/22/indian-food-5179717_1280.jpg'; this.onerror=null;" />
+                                    <div class="absolute top-3 left-3">
+                                        <span class="bg-error-500 text-white px-2 py-1 rounded text-xs font-medium">
+                                            <span class="inline-block w-2 h-2 bg-white rounded-sm mr-1"></span>NON-VEG
+                                        </span>
+                                    </div>
+                                    <div class="absolute top-3 right-3">
+                                        <button class="bg-white/90 backdrop-blur-sm p-2 rounded-full hover:bg-white transition-organic">
+                                            <svg class="w-4 h-4 text-text-secondary hover:text-error-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <div class="flex items-start justify-between mb-2">
+                                        <h3 class="font-playfair text-xl font-semibold text-text-primary">Chicken Seekh Kebab</h3>
+                                        <div class="flex items-center space-x-1">
+                                            <svg class="w-4 h-4 text-accent-400 fill-current" viewBox="0 0 24 24">
+                                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                            </svg>
+                                            <span class="text-sm text-text-secondary">4.3</span>
+                                        </div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mb-4 leading-relaxed">
+                                        Minced chicken blended with aromatic spices, shaped on skewers and grilled in our clay tandoor for authentic smoky flavor.
+                                    </p>
+                                    <div class="flex items-center justify-between mb-4">
+                                        <div class="flex items-center space-x-2">
+                                            <span class="text-2xl font-bold text-primary-600">₹380</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Customization Options -->
+                                    <div class="mb-4">
+                                        <p class="text-sm font-medium text-text-primary mb-2">Spice Level:</p>
+                                        <div class="flex space-x-2">
+                                            <button class="spice-level px-3 py-1 rounded text-xs border border-primary-200 text-text-secondary hover:border-primary-600 hover:text-primary-600" data-level="mild">Mild</button>
+                                            <button class="spice-level active px-3 py-1 rounded text-xs border border-primary-600 bg-primary-50 text-primary-600" data-level="medium">Medium</button>
+                                            <button class="spice-level px-3 py-1 rounded text-xs border border-primary-200 text-text-secondary hover:border-primary-600 hover:text-primary-600" data-level="hot">Hot</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-center justify-between">
+                                        <div class="flex items-center space-x-3">
+                                            <button class="quantity-btn bg-primary-100 text-primary-600 w-8 h-8 rounded-full flex items-center justify-center hover:bg-primary-200 transition-organic" data-action="decrease">
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M19 13H5v-2h14v2z"/>
+                                                </svg>
+                                            </button>
+                                            <span class="quantity-display font-semibold text-text-primary min-w-[2rem] text-center">1</span>
+                                            <button class="quantity-btn bg-primary-100 text-primary-600 w-8 h-8 rounded-full flex items-center justify-center hover:bg-primary-200 transition-organic" data-action="increase">
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                        <button class="add-to-cart bg-primary-600 hover:bg-primary-700 text-white px-6 py-2 rounded-lg font-semibold transition-organic">
+                                            Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Main Course Section -->
+                    <div id="mains" class="menu-section mb-12">
+                        <div class="flex items-center justify-between mb-6">
+                            <h2 class="font-playfair text-3xl font-bold text-text-primary">Main Course</h2>
+                            <span class="text-sm text-text-secondary">12 items</span>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- Butter Chicken -->
+                            <div class="menu-item bg-white rounded-xl shadow-warm overflow-hidden hover:shadow-warm-lg transition-organic" data-category="nonveg bestseller">
+                                <div class="relative">
+                                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Butter Chicken" class="w-full h-48 object-cover" onerror="this.src='https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                    <div class="absolute top-3 left-3 flex space-x-2">
+                                        <span class="bg-error-500 text-white px-2 py-1 rounded text-xs font-medium">
+                                            <span class="inline-block w-2 h-2 bg-white rounded-sm mr-1"></span>NON-VEG
+                                        </span>
+                                        <span class="bg-accent-400 text-primary-900 px-2 py-1 rounded text-xs font-medium">BESTSELLER</span>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <div class="flex items-start justify-between mb-2">
+                                        <h3 class="font-playfair text-xl font-semibold text-text-primary">Butter Chicken</h3>
+                                        <div class="flex items-center space-x-1">
+                                            <svg class="w-4 h-4 text-accent-400 fill-current" viewBox="0 0 24 24">
+                                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                            </svg>
+                                            <span class="text-sm text-text-secondary">4.8</span>
+                                        </div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mb-4 leading-relaxed">
+                                        Our signature dish - tender chicken in rich, creamy tomato gravy with aromatic spices. A true South Indian classic.
+                                    </p>
+                                    <div class="flex items-center justify-between mb-4">
+                                        <span class="text-2xl font-bold text-primary-600">₹420</span>
+                                    </div>
+                                    
+                                    <div class="mb-4">
+                                        <p class="text-sm font-medium text-text-primary mb-2">Spice Level:</p>
+                                        <div class="flex space-x-2">
+                                            <button class="spice-level active px-3 py-1 rounded text-xs border border-primary-600 bg-primary-50 text-primary-600" data-level="mild">Mild</button>
+                                            <button class="spice-level px-3 py-1 rounded text-xs border border-primary-200 text-text-secondary hover:border-primary-600 hover:text-primary-600" data-level="medium">Medium</button>
+                                            <button class="spice-level px-3 py-1 rounded text-xs border border-primary-200 text-text-secondary hover:border-primary-600 hover:text-primary-600" data-level="hot">Hot</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-center justify-between">
+                                        <div class="flex items-center space-x-3">
+                                            <button class="quantity-btn bg-primary-100 text-primary-600 w-8 h-8 rounded-full flex items-center justify-center hover:bg-primary-200 transition-organic" data-action="decrease">
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M19 13H5v-2h14v2z"/>
+                                                </svg>
+                                            </button>
+                                            <span class="quantity-display font-semibold text-text-primary min-w-[2rem] text-center">1</span>
+                                            <button class="quantity-btn bg-primary-100 text-primary-600 w-8 h-8 rounded-full flex items-center justify-center hover:bg-primary-200 transition-organic" data-action="increase">
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                        <button class="add-to-cart bg-primary-600 hover:bg-primary-700 text-white px-6 py-2 rounded-lg font-semibold transition-organic">
+                                            Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Dal Makhani -->
+                            <div class="menu-item bg-white rounded-xl shadow-warm overflow-hidden hover:shadow-warm-lg transition-organic" data-category="veg bestseller">
+                                <div class="relative">
+                                    <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?q=80&w=2017&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Dal Makhani" class="w-full h-48 object-cover" onerror="this.src='https://images.pexels.com/photos/5560763/pexels-photo-5560763.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                    <div class="absolute top-3 left-3 flex space-x-2">
+                                        <span class="bg-success-500 text-white px-2 py-1 rounded text-xs font-medium">
+                                            <span class="inline-block w-2 h-2 bg-white rounded-sm mr-1"></span>VEG
+                                        </span>
+                                        <span class="bg-accent-400 text-primary-900 px-2 py-1 rounded text-xs font-medium">BESTSELLER</span>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <div class="flex items-start justify-between mb-2">
+                                        <h3 class="font-playfair text-xl font-semibold text-text-primary">Dal Makhani</h3>
+                                        <div class="flex items-center space-x-1">
+                                            <svg class="w-4 h-4 text-accent-400 fill-current" viewBox="0 0 24 24">
+                                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                            </svg>
+                                            <span class="text-sm text-text-secondary">4.6</span>
+                                        </div>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mb-4 leading-relaxed">
+                                        Slow-cooked black lentils in rich tomato gravy with butter and cream. A North Indian comfort food classic.
+                                    </p>
+                                    <div class="flex items-center justify-between mb-4">
+                                        <span class="text-2xl font-bold text-primary-600">₹280</span>
+                                    </div>
+                                    
+                                    <div class="mb-4">
+                                        <p class="text-sm font-medium text-text-primary mb-2">Spice Level:</p>
+                                        <div class="flex space-x-2">
+                                            <button class="spice-level active px-3 py-1 rounded text-xs border border-primary-600 bg-primary-50 text-primary-600" data-level="mild">Mild</button>
+                                            <button class="spice-level px-3 py-1 rounded text-xs border border-primary-200 text-text-secondary hover:border-primary-600 hover:text-primary-600" data-level="medium">Medium</button>
+                                            <button class="spice-level px-3 py-1 rounded text-xs border border-primary-200 text-text-secondary hover:border-primary-600 hover:text-primary-600" data-level="hot">Hot</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-center justify-between">
+                                        <div class="flex items-center space-x-3">
+                                            <button class="quantity-btn bg-primary-100 text-primary-600 w-8 h-8 rounded-full flex items-center justify-center hover:bg-primary-200 transition-organic" data-action="decrease">
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M19 13H5v-2h14v2z"/>
+                                                </svg>
+                                            </button>
+                                            <span class="quantity-display font-semibold text-text-primary min-w-[2rem] text-center">1</span>
+                                            <button class="quantity-btn bg-primary-100 text-primary-600 w-8 h-8 rounded-full flex items-center justify-center hover:bg-primary-200 transition-organic" data-action="increase">
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                    <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                        <button class="add-to-cart bg-primary-600 hover:bg-primary-700 text-white px-6 py-2 rounded-lg font-semibold transition-organic">
+                                            Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Combo Meals Section -->
+                    <div id="combos" class="menu-section mb-12">
+                        <div class="flex items-center justify-between mb-6">
+                            <h2 class="font-playfair text-3xl font-bold text-text-primary">Family Combos</h2>
+                            <span class="text-sm text-text-secondary">4 items</span>
+                        </div>
+
+                        <div class="grid grid-cols-1 gap-6">
+                            <!-- Family Combo -->
+                            <div class="menu-item bg-white rounded-xl shadow-warm overflow-hidden hover:shadow-warm-lg transition-organic" data-category="combo bestseller">
+                                <div class="grid grid-cols-1 lg:grid-cols-2">
+                                    <div class="relative">
+                                        <img src="https://images.pexels.com/photos/1624487/pexels-photo-1624487.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Family Feast Combo" class="w-full h-64 lg:h-full object-cover" onerror="this.src='https://images.pixabay.com/photos/2020/03/30/13/29/biryani-4984770_1280.jpg'; this.onerror=null;" />
+                                        <div class="absolute top-3 left-3 flex space-x-2">
+                                            <span class="bg-accent-400 text-primary-900 px-2 py-1 rounded text-xs font-medium">FAMILY COMBO</span>
+                                            <span class="bg-success-500 text-white px-2 py-1 rounded text-xs font-medium">SAVES ₹200</span>
+                                        </div>
+                                    </div>
+                                    <div class="p-6">
+                                        <div class="flex items-start justify-between mb-2">
+                                            <h3 class="font-playfair text-2xl font-semibold text-text-primary">Family Feast Combo</h3>
+                                            <div class="flex items-center space-x-1">
+                                                <svg class="w-4 h-4 text-accent-400 fill-current" viewBox="0 0 24 24">
+                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                                </svg>
+                                                <span class="text-sm text-text-secondary">4.7</span>
+                                            </div>
+                                        </div>
+                                        <p class="text-text-secondary text-sm mb-4 leading-relaxed">
+                                            Perfect for 4-5 people. Includes Butter Chicken, Dal Makhani, Paneer Tikka, 4 Naan, Basmati Rice, and Gulab Jamun.
+                                        </p>
+                                        
+                                        <!-- Combo Items -->
+                                        <div class="mb-4">
+                                            <h4 class="font-medium text-text-primary mb-2">What's Included:</h4>
+                                            <div class="grid grid-cols-2 gap-2 text-sm text-text-secondary">
+                                                <div class="flex items-center">
+                                                    <span class="w-2 h-2 bg-primary-600 rounded-full mr-2"></span>
+                                                    Butter Chicken
+                                                </div>
+                                                <div class="flex items-center">
+                                                    <span class="w-2 h-2 bg-primary-600 rounded-full mr-2"></span>
+                                                    Dal Makhani
+                                                </div>
+                                                <div class="flex items-center">
+                                                    <span class="w-2 h-2 bg-primary-600 rounded-full mr-2"></span>
+                                                    Paneer Tikka
+                                                </div>
+                                                <div class="flex items-center">
+                                                    <span class="w-2 h-2 bg-primary-600 rounded-full mr-2"></span>
+                                                    4 Butter Naan
+                                                </div>
+                                                <div class="flex items-center">
+                                                    <span class="w-2 h-2 bg-primary-600 rounded-full mr-2"></span>
+                                                    Basmati Rice
+                                                </div>
+                                                <div class="flex items-center">
+                                                    <span class="w-2 h-2 bg-primary-600 rounded-full mr-2"></span>
+                                                    Gulab Jamun (4 pcs)
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="flex items-center justify-between mb-4">
+                                            <div class="flex items-center space-x-2">
+                                                <span class="text-3xl font-bold text-primary-600">₹1,299</span>
+                                                <span class="text-lg text-text-secondary line-through">₹1,499</span>
+                                            </div>
+                                            <span class="text-sm text-success-600 bg-success-50 px-3 py-1 rounded">Save ₹200</span>
+                                        </div>
+
+                                        <div class="flex items-center justify-between">
+                                            <div class="flex items-center space-x-3">
+                                                <button class="quantity-btn bg-primary-100 text-primary-600 w-8 h-8 rounded-full flex items-center justify-center hover:bg-primary-200 transition-organic" data-action="decrease">
+                                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                        <path d="M19 13H5v-2h14v2z"/>
+                                                    </svg>
+                                                </button>
+                                                <span class="quantity-display font-semibold text-text-primary min-w-[2rem] text-center">1</span>
+                                                <button class="quantity-btn bg-primary-100 text-primary-600 w-8 h-8 rounded-full flex items-center justify-center hover:bg-primary-200 transition-organic" data-action="increase">
+                                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                                        <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                                                    </svg>
+                                                </button>
+                                            </div>
+                                            <button class="add-to-cart bg-primary-600 hover:bg-primary-700 text-white px-8 py-3 rounded-lg font-semibold transition-organic">
+                                                Add to Cart
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="fixed inset-y-0 right-0 z-50 w-96 bg-white shadow-warm-lg transform translate-x-full transition-organic duration-300">
+        <div class="flex flex-col h-full">
+            <!-- Cart Header -->
+            <div class="flex items-center justify-between p-6 border-b border-primary-100">
+                <h2 class="font-playfair text-2xl font-bold text-text-primary">Your Order</h2>
+                <button id="close-cart" class="text-text-secondary hover:text-text-primary">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Cart Items Container -->
+            <div class="flex-1 overflow-y-auto p-6">
+                <div id="cart-items-container" class="space-y-4">
+                    <!-- Cart items will be dynamically inserted here -->
+                    <div id="empty-cart-message" class="text-center py-8">
+                        <svg class="w-16 h-16 mx-auto text-primary-200 mb-4" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
+                        </svg>
+                        <p class="text-text-secondary">Your cart is empty</p>
+                        <p class="text-sm text-text-secondary mt-2">Add some delicious items from our menu!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cart Footer -->
+            <div id="cart-footer" class="border-t border-primary-100 p-6 hidden">
+                <!-- Bill Summary -->
+                <div class="space-y-2 mb-4">
+                    <div class="flex justify-between text-text-secondary">
+                        <span>Subtotal</span>
+                        <span id="cart-subtotal">₹0</span>
+                    </div>
+                    <div class="flex justify-between text-text-secondary">
+                        <span>Delivery Fee</span>
+                        <span id="cart-delivery" class="text-success-600">FREE</span>
+                    </div>
+                    <div class="flex justify-between text-text-secondary">
+                        <span>Taxes (5%)</span>
+                        <span id="cart-tax">₹0</span>
+                    </div>
+                    <div class="border-t border-primary-100 pt-2 flex justify-between font-bold text-lg">
+                        <span>Total</span>
+                        <span id="cart-total" class="text-primary-600">₹0</span>
+                    </div>
+                </div>
+
+                <!-- Checkout Button -->
+                <a href="checkout.html" class="w-full bg-primary-600 hover:bg-primary-700 text-white py-4 rounded-lg font-semibold text-lg transition-organic flex items-center justify-center">
+                    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                    </svg>
+                    Proceed to Checkout
+                </a>
+
+                <!-- Delivery Time -->
+                <p class="text-center text-sm text-text-secondary mt-3">
+                    🚚 Estimated delivery: 35-45 minutes
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Overlay -->
+    <div id="cart-overlay" class="fixed inset-0 bg-black/50 z-40 opacity-0 pointer-events-none transition-organic duration-300"></div>
+
+    <!-- Delivery Zone Modal -->
+    <div id="delivery-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 opacity-0 pointer-events-none transition-organic duration-300">
+        <div class="bg-white rounded-2xl shadow-warm-lg max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+            <div class="p-6 border-b border-primary-100">
+                <div class="flex items-center justify-between">
+                    <h2 class="font-playfair text-2xl font-bold text-text-primary">Delivery Zones</h2>
+                    <button id="close-delivery-modal" class="text-text-secondary hover:text-text-primary">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="p-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Zone List -->
+                    <div>
+                        <h3 class="font-semibold text-text-primary mb-4">Available Areas</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between p-3 bg-success-50 rounded-lg border border-success-200">
+                                <div>
+                                    <h4 class="font-medium text-text-primary">Neelambur</h4>
+                                    <p class="text-sm text-text-secondary">Coimbatore</p>
+                                </div>
+                                <span class="text-success-600 font-semibold">20-30 min</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-primary-50 rounded-lg border border-primary-200">
+                                <div>
+                                    <h4 class="font-medium text-text-primary">Khan Market</h4>
+                                    <p class="text-sm text-text-secondary">Coimbatore</p>
+                                </div>
+                                <span class="text-primary-600 font-semibold">25-35 min</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-primary-50 rounded-lg border border-primary-200">
+                                <div>
+                                    <h4 class="font-medium text-text-primary">India Gate</h4>
+                                    <p class="text-sm text-text-secondary">Coimbatore</p>
+                                </div>
+                                <span class="text-primary-600 font-semibold">30-40 min</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-primary-50 rounded-lg border border-primary-200">
+                                <div>
+                                    <h4 class="font-medium text-text-primary">Karol Bagh</h4>
+                                    <p class="text-sm text-text-secondary">Coimbatore</p>
+                                </div>
+                                <span class="text-primary-600 font-semibold">35-45 min</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map Placeholder -->
+                    <div>
+                        <h3 class="font-semibold text-text-primary mb-4">Coverage Map</h3>
+                        <div class="bg-surface rounded-lg p-8 text-center">
+                            <svg class="w-32 h-32 mx-auto text-primary-300 mb-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                            </svg>
+                            <p class="text-text-secondary">Interactive delivery zone map</p>
+                            <p class="text-sm text-text-secondary mt-2">Covering 15km radius from Neelambur, Coimbatore</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Brand Info -->
+                <div class="lg:col-span-2">
+                    <div class="flex items-center mb-6">
+                        <svg class="h-12 w-12" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="#D2691E" stroke="#8B4513" stroke-width="2"/>
+                            <text x="20" y="26" text-anchor="middle" class="fill-white font-playfair font-bold text-lg">KC</text>
+                        </svg>
+                        <div class="ml-4">
+                            <h3 class="font-playfair font-bold text-2xl text-primary-400">Kavin Cafe</h3>
+                            <p class="text-white/70">Tamil Cultural Dining Experience</p>
+                        </div>
+                    </div>
+                    <p class="text-white/80 mb-6 max-w-md leading-relaxed">
+                        Experience the soul of India through our authentic cuisine, cultural performances, and warm hospitality. Every dish tells a story, every visit creates memories.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="https://facebook.com/kavincafe" target="_blank" class="text-white/70 hover:text-primary-400 transition-organic">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com/kavincafecoimbatore" target="_blank" class="text-white/70 hover:text-primary-400 transition-organic">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="https://twitter.com/kavincafe" target="_blank" class="text-white/70 hover:text-primary-400 transition-organic">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-playfair font-semibold text-lg mb-6 text-primary-400">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="menu_experience.html" class="text-white/70 hover:text-white transition-organic">Menu</a></li>
+                        <li><a href="reservation_portal.html" class="text-white/70 hover:text-white transition-organic">Reservations</a></li>
+                        <li><a href="cultural_events.html" class="text-white/70 hover:text-white transition-organic">Events</a></li>
+                        <li><a href="order_online.html" class="text-white/70 hover:text-white transition-organic">Order Online</a></li>
+                        <li><a href="private_dining.html" class="text-white/70 hover:text-white transition-organic">Private Dining</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-playfair font-semibold text-lg mb-6 text-primary-400">Visit Us</h4>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-primary-400 mr-3 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                            </svg>
+                            <div>
+                                <p class="text-white/80">Neelambur</p>
+                                <p class="text-white/80">Coimbatore - 641062</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-primary-400 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                            </svg>
+                            <p class="text-white/80">+91 86681 81801</p>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-primary-400 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                            </svg>
+                            <p class="text-white/80">hello@kavincafe.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-white/20 mt-12 pt-8 text-center">
+                <p class="text-white/60">© 2025 Kavin Cafe. All Rights Reserved. | Crafted with ❤️ for Tamil Food Lovers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // ============================================
+        // CART SYSTEM WITH LOCALSTORAGE
+        // ============================================
+        
+        // Initialize cart from localStorage or empty array
+        let cart = JSON.parse(localStorage.getItem('kavinCafeCart')) || [];
+
+        // Save cart to localStorage
+        function saveCart() {
+            localStorage.setItem('kavinCafeCart', JSON.stringify(cart));
+            updateCartUI();
+            updateCartCount();
+        }
+
+        // Get item info from menu item element
+        function getItemInfo(menuItem) {
+            const name = menuItem.querySelector('h3').textContent.trim();
+            // Get the price from the bold text-primary-600 price element (not strikethrough)
+            const priceElement = menuItem.querySelector('.text-2xl.font-bold.text-primary-600, .text-3xl.font-bold.text-primary-600');
+            let price = 0;
+            if (priceElement) {
+                const priceText = priceElement.textContent;
+                price = parseInt(priceText.replace(/[₹,\s]/g, '')) || 0;
+            }
+            const imgElement = menuItem.querySelector('img');
+            const img = imgElement ? imgElement.src : '';
+            const quantityElement = menuItem.querySelector('.quantity-display');
+            const quantity = quantityElement ? parseInt(quantityElement.textContent) || 1 : 1;
+            const spiceBtn = menuItem.querySelector('.spice-level.active');
+            const spice = spiceBtn ? spiceBtn.textContent.trim() : 'Medium';
+            const isVeg = menuItem.querySelector('.bg-success-500') !== null;
+            
+            return { name, price, img, quantity, spice, isVeg };
+        }
+
+        // Add item to cart
+        function addToCart(itemInfo) {
+            const existingIndex = cart.findIndex(item => 
+                item.name === itemInfo.name && item.spice === itemInfo.spice
+            );
+            
+            if (existingIndex > -1) {
+                cart[existingIndex].quantity += itemInfo.quantity;
+            } else {
+                cart.push({
+                    id: Date.now(),
+                    ...itemInfo
+                });
+            }
+            saveCart();
+        }
+
+        // Update item quantity in cart
+        function updateCartItemQuantity(id, change) {
+            const itemIndex = cart.findIndex(item => item.id === id);
+            if (itemIndex > -1) {
+                cart[itemIndex].quantity += change;
+                if (cart[itemIndex].quantity <= 0) {
+                    cart.splice(itemIndex, 1);
+                }
+                saveCart();
+            }
+        }
+
+        // Remove item from cart
+        function removeFromCart(id) {
+            cart = cart.filter(item => item.id !== id);
+            saveCart();
+        }
+
+        // Calculate cart totals
+        function calculateTotals() {
+            const subtotal = cart.reduce((sum, item) => {
+                const itemPrice = parseInt(item.price) || 0;
+                const itemQty = parseInt(item.quantity) || 0;
+                return sum + (itemPrice * itemQty);
+            }, 0);
+            const deliveryFee = subtotal >= 500 ? 0 : 40;
+            const tax = Math.round(subtotal * 0.05);
+            const total = subtotal + deliveryFee + tax;
+            return { subtotal, deliveryFee, tax, total };
+        }
+
+        // Update cart count badge
+        function updateCartCount() {
+            const cartCount = document.getElementById('cart-count');
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            cartCount.textContent = totalItems;
+            cartCount.style.display = totalItems > 0 ? 'flex' : 'none';
+        }
+
+        // Update cart sidebar UI
+        function updateCartUI() {
+            const container = document.getElementById('cart-items-container');
+            const emptyMsg = document.getElementById('empty-cart-message');
+            const footer = document.getElementById('cart-footer');
+            
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div id="empty-cart-message" class="text-center py-8">
+                        <svg class="w-16 h-16 mx-auto text-primary-200 mb-4" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
+                        </svg>
+                        <p class="text-text-secondary">Your cart is empty</p>
+                        <p class="text-sm text-text-secondary mt-2">Add some delicious items from our menu!</p>
+                    </div>
+                `;
+                footer.classList.add('hidden');
+                return;
+            }
+
+            footer.classList.remove('hidden');
+            
+            let itemsHTML = '';
+            cart.forEach(item => {
+                itemsHTML += `
+                    <div class="flex items-center space-x-4 p-4 bg-surface rounded-lg" data-cart-id="${item.id}">
+                        <img src="${item.img}" alt="${item.name}" class="w-16 h-16 object-cover rounded-lg" onerror="this.src='https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg'; this.onerror=null;" />
+                        <div class="flex-1">
+                            <div class="flex items-start justify-between">
+                                <div>
+                                    <h4 class="font-semibold text-text-primary">${item.name}</h4>
+                                    <p class="text-sm text-text-secondary">
+                                        ${item.isVeg ? '🟢' : '🔴'} ${item.spice} spice
+                                    </p>
+                                </div>
+                                <button onclick="removeFromCart(${item.id})" class="text-text-secondary hover:text-error-500">
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="flex items-center justify-between mt-2">
+                                <span class="font-bold text-primary-600">₹${item.price * item.quantity}</span>
+                                <div class="flex items-center space-x-2">
+                                    <button onclick="updateCartItemQuantity(${item.id}, -1)" class="w-6 h-6 bg-primary-100 text-primary-600 rounded-full flex items-center justify-center text-sm hover:bg-primary-200">-</button>
+                                    <span class="font-semibold min-w-[20px] text-center">${item.quantity}</span>
+                                    <button onclick="updateCartItemQuantity(${item.id}, 1)" class="w-6 h-6 bg-primary-100 text-primary-600 rounded-full flex items-center justify-center text-sm hover:bg-primary-200">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            container.innerHTML = itemsHTML;
+
+            // Update totals
+            const totals = calculateTotals();
+            document.getElementById('cart-subtotal').textContent = `₹${totals.subtotal.toLocaleString()}`;
+            document.getElementById('cart-delivery').textContent = totals.deliveryFee === 0 ? 'FREE' : `₹${totals.deliveryFee}`;
+            document.getElementById('cart-delivery').className = totals.deliveryFee === 0 ? 'text-success-600' : '';
+            document.getElementById('cart-tax').textContent = `₹${totals.tax}`;
+            document.getElementById('cart-total').textContent = `₹${totals.total.toLocaleString()}`;
+        }
+
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        // Cart functionality
+        const cartToggle = document.getElementById('cart-toggle');
+        const cartSidebar = document.getElementById('cart-sidebar');
+        const cartOverlay = document.getElementById('cart-overlay');
+        const closeCart = document.getElementById('close-cart');
+
+        function openCart() {
+            updateCartUI();
+            cartSidebar.classList.remove('translate-x-full');
+            cartOverlay.classList.remove('opacity-0', 'pointer-events-none');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeCartSidebar() {
+            cartSidebar.classList.add('translate-x-full');
+            cartOverlay.classList.add('opacity-0', 'pointer-events-none');
+            document.body.style.overflow = 'auto';
+        }
+
+        cartToggle.addEventListener('click', openCart);
+        closeCart.addEventListener('click', closeCartSidebar);
+        cartOverlay.addEventListener('click', closeCartSidebar);
+
+        // Filter functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const menuItems = document.querySelectorAll('.menu-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterBtns.forEach(b => {
+                    b.classList.remove('active', 'bg-primary-600', 'text-white');
+                    b.classList.add('bg-white', 'text-text-secondary');
+                });
+                
+                // Add active class to clicked button
+                btn.classList.add('active', 'bg-primary-600', 'text-white');
+                btn.classList.remove('bg-white', 'text-text-secondary');
+
+                const filter = btn.dataset.filter;
+                
+                menuItems.forEach(item => {
+                    if (filter === 'all') {
+                        item.style.display = 'block';
+                    } else {
+                        const categories = item.dataset.category.split(' ');
+                        if (categories.includes(filter)) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    }
+                });
+            });
+        });
+
+        // Category navigation
+        const categoryLinks = document.querySelectorAll('.category-link');
+        
+        categoryLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                
+                // Remove active class from all links
+                categoryLinks.forEach(l => {
+                    l.classList.remove('active', 'bg-primary-50', 'text-primary-600');
+                    l.classList.add('text-text-secondary');
+                });
+                
+                // Add active class to clicked link
+                link.classList.add('active', 'bg-primary-50', 'text-primary-600');
+                link.classList.remove('text-text-secondary');
+
+                // Scroll to section
+                const targetId = link.getAttribute('href').substring(1);
+                const targetSection = document.getElementById(targetId);
+                if (targetSection) {
+                    targetSection.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Quantity controls for menu items
+        document.addEventListener('click', (e) => {
+            if (e.target.closest('.quantity-btn')) {
+                const btn = e.target.closest('.quantity-btn');
+                const action = btn.dataset.action;
+                const quantityDisplay = btn.parentElement.querySelector('.quantity-display');
+                let quantity = parseInt(quantityDisplay.textContent);
+
+                if (action === 'increase') {
+                    quantity++;
+                } else if (action === 'decrease' && quantity > 1) {
+                    quantity--;
+                }
+
+                quantityDisplay.textContent = quantity;
+            }
+        });
+
+        // Spice level selection
+        document.addEventListener('click', (e) => {
+            if (e.target.classList.contains('spice-level')) {
+                const spiceLevels = e.target.parentElement.querySelectorAll('.spice-level');
+                
+                spiceLevels.forEach(level => {
+                    level.classList.remove('active', 'border-primary-600', 'bg-primary-50', 'text-primary-600');
+                    level.classList.add('border-primary-200', 'text-text-secondary');
+                });
+                
+                e.target.classList.add('active', 'border-primary-600', 'bg-primary-50', 'text-primary-600');
+                e.target.classList.remove('border-primary-200', 'text-text-secondary');
+            }
+        });
+
+        // Add to cart functionality
+        document.addEventListener('click', (e) => {
+            if (e.target.classList.contains('add-to-cart')) {
+                const menuItem = e.target.closest('.menu-item');
+                if (menuItem) {
+                    const itemInfo = getItemInfo(menuItem);
+                    addToCart(itemInfo);
+                    
+                    // Visual feedback
+                    e.target.textContent = '✓ Added!';
+                    e.target.classList.add('bg-success-600');
+                    
+                    setTimeout(() => {
+                        e.target.textContent = 'Add to Cart';
+                        e.target.classList.remove('bg-success-600');
+                    }, 1000);
+                    
+                    // Reset quantity to 1
+                    menuItem.querySelector('.quantity-display').textContent = '1';
+                }
+            }
+        });
+
+        // Delivery modal
+        const deliveryModal = document.getElementById('delivery-modal');
+        const closeDeliveryModal = document.getElementById('close-delivery-modal');
+
+        function openDeliveryModal() {
+            deliveryModal.classList.remove('opacity-0', 'pointer-events-none');
+        }
+
+        function closeDeliveryModalFunc() {
+            deliveryModal.classList.add('opacity-0', 'pointer-events-none');
+        }
+
+        if (closeDeliveryModal) {
+            closeDeliveryModal.addEventListener('click', closeDeliveryModalFunc);
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for category highlighting
+        const sections = document.querySelectorAll('.menu-section');
+        const navLinks = document.querySelectorAll('.category-link');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+                    
+                    navLinks.forEach(link => {
+                        link.classList.remove('active', 'bg-primary-50', 'text-primary-600');
+                        link.classList.add('text-text-secondary');
+                    });
+                    
+                    const activeLink = document.querySelector(`.category-link[href="#${id}"]`);
+                    if (activeLink) {
+                        activeLink.classList.add('active', 'bg-primary-50', 'text-primary-600');
+                        activeLink.classList.remove('text-text-secondary');
+                    }
+                }
+            });
+        }, {
+            threshold: 0.3,
+            rootMargin: '-100px 0px -50% 0px'
+        });
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+
+        // Initialize cart on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            updateCartCount();
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reserve Your Table - Kavin Cafe | Book Authentic Indian Dining Experience</title>
+    <meta name="description" content="Reserve your table at Kavin Cafe, Neelambur. Real-time availability, special event bookings, cultural experiences, and premium dining options in Coimbatore." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fkavincafe9927back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.6"></script>
+</head>
+<body class="bg-background font-inter text-text-primary">
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-primary-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-10 w-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="#D2691E" stroke="#8B4513" stroke-width="2"/>
+                            <text x="20" y="26" text-anchor="middle" class="fill-white font-playfair font-bold text-lg">KC</text>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <h1 class="font-playfair font-bold text-xl text-primary-600">Kavin Cafe</h1>
+                        <p class="text-xs text-text-secondary">Tamil Cultural Dining</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="homepage.html" class="text-text-secondary hover:text-primary-600 transition-organic">Home</a>
+                        <a href="menu_experience.html" class="text-text-secondary hover:text-primary-600 transition-organic">Menu</a>
+                        <a href="reservation_portal.html" class="text-primary-600 font-medium border-b-2 border-primary-600 pb-1">Reservations</a>
+                        <a href="cultural_events.html" class="text-text-secondary hover:text-primary-600 transition-organic">Events</a>
+                        <a href="order_online.html" class="text-text-secondary hover:text-primary-600 transition-organic">Order Online</a>
+                        <a href="private_dining.html" class="text-text-secondary hover:text-primary-600 transition-organic">Private Dining</a>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-text-secondary hover:text-primary-600 focus:outline-none focus:text-primary-600" onclick="toggleMobileMenu()">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-background border-t border-primary-100">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="homepage.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Home</a>
+                <a href="menu_experience.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Menu</a>
+                <a href="reservation_portal.html" class="block px-3 py-2 text-primary-600 font-medium bg-primary-50 rounded-md">Reservations</a>
+                <a href="cultural_events.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Events</a>
+                <a href="order_online.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Order Online</a>
+                <a href="private_dining.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Private Dining</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-16 pb-12 bg-gradient-to-br from-primary-50 to-accent-50">
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 150 Q100 100 150 150 T250 150 T350 150" stroke="#D2691E" stroke-width="2" fill="none"/>
+                <circle cx="100" cy="120" r="3" fill="#D2691E"/>
+                <circle cx="200" cy="180" r="3" fill="#D2691E"/>
+                <circle cx="300" cy="130" r="3" fill="#D2691E"/>
+            </svg>
+        </div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12">
+            <div class="text-center">
+                <h1 class="font-playfair text-4xl md:text-6xl font-bold text-text-primary mb-6">
+                    Reserve Your
+                    <span class="text-primary-600">Culinary Journey</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-text-secondary mb-8 max-w-3xl mx-auto font-crimson">
+                    Secure your table at Coimbatore's Premier destination for authentic Indian dining experiences, cultural performances, and memorable celebrations.
+                </p>
+                <div class="flex items-center justify-center space-x-6 text-sm text-text-secondary">
+                    <div class="flex items-center">
+                        <svg class="w-5 h-5 text-success-600 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                        <span>Real-time Availability</span>
+                    </div>
+                    <div class="flex items-center">
+                        <svg class="w-5 h-5 text-success-600 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                        <span>Instant Confirmation</span>
+                    </div>
+                    <div class="flex items-center">
+                        <svg class="w-5 h-5 text-success-600 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                        <span>Special Events</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Form Section -->
+    <section class="py-16 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                <!-- Reservation Form -->
+                <div class="lg:col-span-2">
+                    <div class="bg-white rounded-2xl shadow-warm-lg p-8">
+                        <div class="mb-8">
+                            <h2 class="font-playfair text-3xl font-bold text-text-primary mb-4">Book Your Table</h2>
+                            <p class="text-text-secondary">Choose your preferred date, time, and experience for an unforgettable dining journey.</p>
+                        </div>
+
+                        <form id="reservation-form" class="space-y-6">
+                            <!-- Date and Time Selection -->
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="reservation-date" class="block text-sm font-semibold text-text-primary mb-2">Preferred Date</label>
+                                    <div class="relative">
+                                        <input type="date" id="reservation-date" name="date" min="2025-07-25" class="w-full px-4 py-3 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-organic" onchange="checkSpecialEvents(this.value)" />
+                                        <svg class="absolute right-3 top-3 w-5 h-5 text-text-secondary pointer-events-none" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/>
+                                        </svg>
+                                    </div>
+                                    <div id="special-event-notice" class="hidden mt-2 p-3 bg-accent-50 border border-accent-200 rounded-lg">
+                                        <div class="flex items-center">
+                                            <svg class="w-5 h-5 text-accent-600 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                            </svg>
+                                            <span class="text-sm font-medium text-accent-700" id="event-text">Special Event Tonight!</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <label for="reservation-time" class="block text-sm font-semibold text-text-primary mb-2">Preferred Time</label>
+                                    <select id="reservation-time" name="time" class="w-full px-4 py-3 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-organic">
+                                        <option value>Select Time</option>
+                                        <option value="12:00">12:00 PM - Lunch</option>
+                                        <option value="12:30">12:30 PM - Lunch</option>
+                                        <option value="13:00">1:00 PM - Lunch</option>
+                                        <option value="13:30">1:30 PM - Lunch</option>
+                                        <option value="19:00">7:00 PM - Dinner</option>
+                                        <option value="19:30">7:30 PM - Dinner</option>
+                                        <option value="20:00">8:00 PM - Dinner</option>
+                                        <option value="20:30">8:30 PM - Dinner</option>
+                                        <option value="21:00">9:00 PM - Dinner</option>
+                                        <option value="21:30">9:30 PM - Dinner</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Party Size and Seating Preference -->
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="party-size" class="block text-sm font-semibold text-text-primary mb-2">Party Size</label>
+                                    <select id="party-size" name="guests" onchange="updateSeatingOptions(this.value)" class="w-full px-4 py-3 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-organic">
+                                        <option value>Select Guests</option>
+                                        <option value="1">1 Guest</option>
+                                        <option value="2">2 Guests</option>
+                                        <option value="3">3 Guests</option>
+                                        <option value="4">4 Guests</option>
+                                        <option value="5">5 Guests</option>
+                                        <option value="6">6 Guests</option>
+                                        <option value="7">7 Guests</option>
+                                        <option value="8">8 Guests</option>
+                                        <option value="9">9+ Guests (Group Booking)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="seating-preference" class="block text-sm font-semibold text-text-primary mb-2">Seating Preference</label>
+                                    <select id="seating-preference" name="seating" class="w-full px-4 py-3 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-organic">
+                                        <option value>Any Available</option>
+                                        <option value="window">Window Table</option>
+                                        <option value="corner">Intimate Corner</option>
+                                        <option value="main-hall">Main Dining Hall</option>
+                                        <option value="private">Private Section</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Special Occasion -->
+                            <div>
+                                <label class="block text-sm font-semibold text-text-primary mb-3">Special Occasion</label>
+                                <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                                    <label class="flex items-center p-3 border border-primary-200 rounded-lg cursor-pointer hover:bg-primary-50 transition-organic">
+                                        <input type="radio" name="occasion" value="none" class="sr-only" checked />
+                                        <div class="occasion-radio w-4 h-4 border-2 border-primary-300 rounded-full mr-3 flex items-center justify-center">
+                                            <div class="w-2 h-2 bg-primary-600 rounded-full opacity-0"></div>
+                                        </div>
+                                        <span class="text-sm">Regular Dining</span>
+                                    </label>
+                                    <label class="flex items-center p-3 border border-primary-200 rounded-lg cursor-pointer hover:bg-primary-50 transition-organic">
+                                        <input type="radio" name="occasion" value="birthday" class="sr-only" />
+                                        <div class="occasion-radio w-4 h-4 border-2 border-primary-300 rounded-full mr-3 flex items-center justify-center">
+                                            <div class="w-2 h-2 bg-primary-600 rounded-full opacity-0"></div>
+                                        </div>
+                                        <span class="text-sm">Birthday</span>
+                                    </label>
+                                    <label class="flex items-center p-3 border border-primary-200 rounded-lg cursor-pointer hover:bg-primary-50 transition-organic">
+                                        <input type="radio" name="occasion" value="anniversary" class="sr-only" />
+                                        <div class="occasion-radio w-4 h-4 border-2 border-primary-300 rounded-full mr-3 flex items-center justify-center">
+                                            <div class="w-2 h-2 bg-primary-600 rounded-full opacity-0"></div>
+                                        </div>
+                                        <span class="text-sm">Anniversary</span>
+                                    </label>
+                                    <label class="flex items-center p-3 border border-primary-200 rounded-lg cursor-pointer hover:bg-primary-50 transition-organic">
+                                        <input type="radio" name="occasion" value="business" class="sr-only" />
+                                        <div class="occasion-radio w-4 h-4 border-2 border-primary-300 rounded-full mr-3 flex items-center justify-center">
+                                            <div class="w-2 h-2 bg-primary-600 rounded-full opacity-0"></div>
+                                        </div>
+                                        <span class="text-sm">Business</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Experience Add-ons -->
+                            <div>
+                                <label class="block text-sm font-semibold text-text-primary mb-3">Experience Add-ons</label>
+                                <div class="space-y-3">
+                                    <label class="flex items-start p-4 border border-primary-200 rounded-lg cursor-pointer hover:bg-primary-50 transition-organic">
+                                        <input type="checkbox" name="addons[]" value="welcome-ceremony" class="mt-1 mr-3" />
+                                        <div class="flex-1">
+                                            <div class="flex items-center justify-between">
+                                                <span class="font-medium text-text-primary">Traditional Welcome Ceremony</span>
+                                                <span class="text-primary-600 font-semibold">+₹500</span>
+                                            </div>
+                                            <p class="text-sm text-text-secondary mt-1">Tilaka blessing, rose petals, and traditional aarti</p>
+                                        </div>
+                                    </label>
+                                    <label class="flex items-start p-4 border border-primary-200 rounded-lg cursor-pointer hover:bg-primary-50 transition-organic">
+                                        <input type="checkbox" name="addons[]" value="chefs-tasting" class="mt-1 mr-3" />
+                                        <div class="flex-1">
+                                            <div class="flex items-center justify-between">
+                                                <span class="font-medium text-text-primary">Chef's Tasting Menu</span>
+                                                <span class="text-primary-600 font-semibold">+₹1,200</span>
+                                            </div>
+                                            <p class="text-sm text-text-secondary mt-1">7-course journey through regional specialties</p>
+                                        </div>
+                                    </label>
+                                    <label class="flex items-start p-4 border border-primary-200 rounded-lg cursor-pointer hover:bg-primary-50 transition-organic">
+                                        <input type="checkbox" name="addons[]" value="live-music" class="mt-1 mr-3" />
+                                        <div class="flex-1">
+                                            <div class="flex items-center justify-between">
+                                                <span class="font-medium text-text-primary">Private Sitar Performance</span>
+                                                <span class="text-primary-600 font-semibold">+₹2,000</span>
+                                            </div>
+                                            <p class="text-sm text-text-secondary mt-1">30-minute classical performance at your table</p>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Contact Information -->
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="customer-name" class="block text-sm font-semibold text-text-primary mb-2">Full Name *</label>
+                                    <input type="text" id="customer-name" name="name" required class="w-full px-4 py-3 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-organic" placeholder="Enter your full name" />
+                                </div>
+                                <div>
+                                    <label for="customer-phone" class="block text-sm font-semibold text-text-primary mb-2">Phone Number *</label>
+                                    <input type="tel" id="customer-phone" name="phone" required class="w-full px-4 py-3 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-organic" placeholder="+91 98765 43210" />
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="customer-email" class="block text-sm font-semibold text-text-primary mb-2">Email Address</label>
+                                <input type="email" id="customer-email" name="email" class="w-full px-4 py-3 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-organic" placeholder="your.email@example.com" />
+                            </div>
+
+                            <!-- Dietary Requirements -->
+                            <div>
+                                <label for="dietary-requirements" class="block text-sm font-semibold text-text-primary mb-2">Dietary Requirements & Special Requests</label>
+                                <textarea id="dietary-requirements" name="requirements" rows="3" class="w-full px-4 py-3 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 transition-organic" placeholder="Please mention any allergies, dietary restrictions, or special requests..."></textarea>
+                                <div class="mt-2 flex flex-wrap gap-2">
+                                    <button type="button" class="dietary-tag px-3 py-1 bg-primary-50 text-primary-700 text-sm rounded-full border border-primary-200 hover:bg-primary-100 transition-organic" onclick="addDietaryTag(this, 'Vegetarian')">Vegetarian</button>
+                                    <button type="button" class="dietary-tag px-3 py-1 bg-primary-50 text-primary-700 text-sm rounded-full border border-primary-200 hover:bg-primary-100 transition-organic" onclick="addDietaryTag(this, 'Vegan')">Vegan</button>
+                                    <button type="button" class="dietary-tag px-3 py-1 bg-primary-50 text-primary-700 text-sm rounded-full border border-primary-200 hover:bg-primary-100 transition-organic" onclick="addDietaryTag(this, 'Jain')">Jain</button>
+                                    <button type="button" class="dietary-tag px-3 py-1 bg-primary-50 text-primary-700 text-sm rounded-full border border-primary-200 hover:bg-primary-100 transition-organic" onclick="addDietaryTag(this, 'Gluten-Free')">Gluten-Free</button>
+                                    <button type="button" class="dietary-tag px-3 py-1 bg-primary-50 text-primary-700 text-sm rounded-full border border-primary-200 hover:bg-primary-100 transition-organic" onclick="addDietaryTag(this, 'Nut Allergy')">Nut Allergy</button>
+                                </div>
+                            </div>
+
+                            <!-- WhatsApp Updates -->
+                            <div class="flex items-center p-4 bg-success-50 border border-success-200 rounded-lg">
+                                <input type="checkbox" id="whatsapp-updates" name="whatsapp" checked class="mr-3" />
+                                <div class="flex-1">
+                                    <label for="whatsapp-updates" class="font-medium text-success-800 cursor-pointer">Receive updates via WhatsApp</label>
+                                    <p class="text-sm text-success-600 mt-1">Get instant confirmation, reminders, and table updates on WhatsApp</p>
+                                </div>
+                                <svg class="w-6 h-6 text-success-600" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.106"/>
+                                </svg>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <div class="pt-6">
+                                <button type="submit" class="w-full bg-primary-600 hover:bg-primary-700 text-white py-4 px-8 rounded-lg font-semibold text-lg transition-organic shadow-warm-lg">
+                                    Confirm Reservation
+                                </button>
+                                <p class="text-sm text-text-secondary text-center mt-3">
+                                    You'll receive instant confirmation via SMS and WhatsApp
+                                </p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Sidebar Information -->
+                <div class="space-y-8">
+                    <!-- Floor Plan -->
+                    <div class="bg-white rounded-2xl shadow-warm p-6">
+                        <h3 class="font-playfair text-2xl font-bold text-text-primary mb-4">Restaurant Floor Plan</h3>
+                        <div class="relative bg-primary-50 rounded-lg p-4 mb-4">
+                            <svg viewBox="0 0 300 200" class="w-full h-32">
+                                <!-- Main Dining Hall -->
+                                <rect x="20" y="20" width="180" height="120" fill="#FFF8F0" stroke="#D2691E" stroke-width="2" rx="8"/>
+                                <text x="110" y="85" text-anchor="middle" class="fill-primary-600 text-sm font-semibold">Main Dining Hall</text>
+                                
+                                <!-- Private Section -->
+                                <rect x="220" y="20" width="60" height="60" fill="#FFF8F0" stroke="#8B4513" stroke-width="2" rx="4"/>
+                                <text x="250" y="55" text-anchor="middle" class="fill-secondary-600 text-xs font-medium">Private</text>
+                                
+                                <!-- Corner Tables -->
+                                <circle cx="40" cy="40" r="8" fill="#FFD700" stroke="#D2691E" stroke-width="1"/>
+                                <circle cx="180" cy="40" r="8" fill="#FFD700" stroke="#D2691E" stroke-width="1"/>
+                                <circle cx="40" cy="120" r="8" fill="#FFD700" stroke="#D2691E" stroke-width="1"/>
+                                <circle cx="180" cy="120" r="8" fill="#FFD700" stroke="#D2691E" stroke-width="1"/>
+                                
+                                <!-- Window Tables -->
+                                <rect x="15" y="60" width="10" height="40" fill="#228B22" rx="2"/>
+                                <text x="10" y="85" text-anchor="middle" class="fill-success-600 text-xs" transform="rotate(-90 10 85)">Window</text>
+                                
+                                <!-- Stage Area -->
+                                <rect x="80" y="160" width="80" height="20" fill="#D2691E" rx="4"/>
+                                <text x="120" y="173" text-anchor="middle" class="fill-white text-xs font-medium">Performance Stage</text>
+                            </svg>
+                        </div>
+                        <div class="space-y-2 text-sm">
+                            <div class="flex items-center">
+                                <div class="w-4 h-4 bg-accent-400 rounded-full mr-3"></div>
+                                <span>Corner Tables (2-4 guests)</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-4 h-4 bg-success-600 rounded mr-3"></div>
+                                <span>Window Seating (2-6 guests)</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-4 h-4 bg-secondary-600 rounded mr-3"></div>
+                                <span>Private Section (6-12 guests)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Today's Availability -->
+                    <div class="bg-white rounded-2xl shadow-warm p-6">
+                        <h3 class="font-playfair text-2xl font-bold text-text-primary mb-4">Today's Availability</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between p-3 bg-success-50 border border-success-200 rounded-lg">
+                                <div>
+                                    <span class="font-semibold text-success-800">7:30 PM</span>
+                                    <p class="text-sm text-success-600">Available</p>
+                                </div>
+                                <svg class="w-5 h-5 text-success-600" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                </svg>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-success-50 border border-success-200 rounded-lg">
+                                <div>
+                                    <span class="font-semibold text-success-800">8:00 PM</span>
+                                    <p class="text-sm text-success-600">Available</p>
+                                </div>
+                                <svg class="w-5 h-5 text-success-600" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                </svg>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-warning-50 border border-warning-200 rounded-lg">
+                                <div>
+                                    <span class="font-semibold text-warning-800">8:30 PM</span>
+                                    <p class="text-sm text-warning-600">Limited</p>
+                                </div>
+                                <svg class="w-5 h-5 text-warning-600" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/>
+                                </svg>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-error-50 border border-error-200 rounded-lg">
+                                <div>
+                                    <span class="font-semibold text-error-800">9:00 PM</span>
+                                    <p class="text-sm text-error-600">Fully Booked</p>
+                                </div>
+                                <svg class="w-5 h-5 text-error-600" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2zm5 13.59L15.59 17 12 13.41 8.41 17 7 15.59 10.59 12 7 8.41 8.41 7 12 10.59 15.59 7 17 8.41 13.41 12 17 15.59z"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Location & Parking -->
+                    <div class="bg-white rounded-2xl shadow-warm p-6">
+                        <h3 class="font-playfair text-2xl font-bold text-text-primary mb-4">Location & Parking</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <svg class="w-5 h-5 text-primary-600 mr-3 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                                </svg>
+                                <div>
+                                    <p class="font-semibold text-text-primary">Neelambur</p>
+                                    <p class="text-sm text-text-secondary">Coimbatore - 641062</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <svg class="w-5 h-5 text-primary-600 mr-3 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.22.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/>
+                                </svg>
+                                <div>
+                                    <p class="font-semibold text-text-primary">Valet Parking Available</p>
+                                    <p class="text-sm text-text-secondary">₹100 for 3 hours</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <svg class="w-5 h-5 text-primary-600 mr-3 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M4 15.5C4 17.43 5.57 19 7.5 19L6 20.5l1.5 1.5L12 17.5 7.5 13 6 14.5l1.5 1.5C5.57 16 4 14.43 4 12.5c0-1.93 1.57-3.5 3.5-3.5S11 10.57 11 12.5c0 1.93-1.57 3.5-3.5 3.5"/>
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                                <div>
+                                    <p class="font-semibold text-text-primary">Rajiv Chowk Metro</p>
+                                    <p class="text-sm text-text-secondary">2 minutes walk</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Support -->
+                    <div class="bg-primary-50 border border-primary-200 rounded-2xl p-6">
+                        <h3 class="font-playfair text-xl font-bold text-primary-800 mb-3">Need Assistance?</h3>
+                        <p class="text-sm text-primary-700 mb-4">Our reservation team is here to help with special requests and group bookings.</p>
+                        <div class="space-y-3">
+                            <a href="tel:+911145678900" class="flex items-center text-primary-700 hover:text-primary-800 transition-organic">
+                                <svg class="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                                </svg>
+                                <span class="font-medium">+91 86681 81801</span>
+                            </a>
+                            <a href="https://wa.me/911145678900" target="_blank" class="flex items-center text-primary-700 hover:text-primary-800 transition-organic">
+                                <svg class="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.106"/>
+                                </svg>
+                                <span class="font-medium">WhatsApp Support</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Events Preview -->
+    <section class="py-16 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-playfair text-4xl md:text-5xl font-bold text-text-primary mb-6">
+                    Upcoming Special Events
+                </h2>
+                <p class="text-xl text-text-secondary max-w-2xl mx-auto font-crimson">
+                    Enhance your dining experience with our cultural performances and special celebrations.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Event 1 -->
+                <div class="bg-white rounded-2xl shadow-warm overflow-hidden">
+                    <div class="relative h-48">
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Ghazal Night" class="w-full h-full object-cover" onerror="this.src='https://images.pexels.com/photos/1190297/pexels-photo-1190297.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-accent-400 text-primary-900 px-3 py-1 rounded-full text-sm font-semibold">Tonight</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Ghazal Night with Ustad Rahman</h3>
+                        <p class="text-text-secondary text-sm mb-4">Experience soulful ghazals while enjoying our signature dishes</p>
+                        <div class="flex items-center text-sm text-text-secondary mb-4">
+                            <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.5 6L12 10.5 8.5 8 12 5.5 15.5 8zM12 17.5l-4.5-2.5V12l4.5 2.5L16.5 12v3l-4.5 2.5z"/>
+                            </svg>
+                            <span>8:00 PM - 10:30 PM</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-primary-600 font-semibold">₹1,500 per person</span>
+                            <a href="cultural_events.html" class="text-primary-600 hover:text-primary-700 font-medium text-sm transition-organic">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="bg-white rounded-2xl shadow-warm overflow-hidden">
+                    <div class="relative h-48">
+                        <img src="https://images.pexels.com/photos/1190297/pexels-photo-1190297.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Festival Celebration" class="w-full h-full object-cover" onerror="this.src='https://images.pixabay.com/photos/2017/11/24/10/43/ticket-2974645_1280.jpg'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-primary-600 text-white px-3 py-1 rounded-full text-sm font-semibold">This Weekend</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Diwali Festival Celebration</h3>
+                        <p class="text-text-secondary text-sm mb-4">Traditional sweets, decorations, and festive menu specials</p>
+                        <div class="flex items-center text-sm text-text-secondary mb-4">
+                            <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/>
+                            </svg>
+                            <span>Oct 28-30, All Day</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-primary-600 font-semibold">Special Menu</span>
+                            <a href="cultural_events.html" class="text-primary-600 hover:text-primary-700 font-medium text-sm transition-organic">Learn More →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="bg-white rounded-2xl shadow-warm overflow-hidden">
+                    <div class="relative h-48">
+                        <img src="https://images.pixabay.com/photos/2017/11/24/10/43/ticket-2974645_1280.jpg" alt="Chef's Table" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-secondary-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Limited Seats</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Chef's Table Experience</h3>
+                        <p class="text-text-secondary text-sm mb-4">Interactive cooking session with our head chef</p>
+                        <div class="flex items-center text-sm text-text-secondary mb-4">
+                            <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/>
+                                <path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+                            </svg>
+                            <span>Every Saturday, 6:00 PM</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-primary-600 font-semibold">₹2,500 per person</span>
+                            <a href="cultural_events.html" class="text-primary-600 hover:text-primary-700 font-medium text-sm transition-organic">Reserve →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Brand Info -->
+                <div class="lg:col-span-2">
+                    <div class="flex items-center mb-6">
+                        <svg class="h-12 w-12" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="#D2691E" stroke="#8B4513" stroke-width="2"/>
+                            <text x="20" y="26" text-anchor="middle" class="fill-white font-playfair font-bold text-lg">KC</text>
+                        </svg>
+                        <div class="ml-4">
+                            <h3 class="font-playfair font-bold text-2xl text-primary-400">Kavin Cafe</h3>
+                            <p class="text-white/70">Tamil Cultural Dining Experience</p>
+                        </div>
+                    </div>
+                    <p class="text-white/80 mb-6 max-w-md leading-relaxed">
+                        Experience the soul of India through our authentic cuisine, cultural performances, and warm hospitality. Every dish tells a story, every visit creates memories.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="https://facebook.com/kavincafe" target="_blank" class="text-white/70 hover:text-primary-400 transition-organic">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com/kavincafecoimbatore" target="_blank" class="text-white/70 hover:text-primary-400 transition-organic">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="https://twitter.com/kavincafe" target="_blank" class="text-white/70 hover:text-primary-400 transition-organic">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-playfair font-semibold text-lg mb-6 text-primary-400">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="menu_experience.html" class="text-white/70 hover:text-white transition-organic">Menu</a></li>
+                        <li><a href="reservation_portal.html" class="text-white/70 hover:text-white transition-organic">Reservations</a></li>
+                        <li><a href="cultural_events.html" class="text-white/70 hover:text-white transition-organic">Events</a></li>
+                        <li><a href="order_online.html" class="text-white/70 hover:text-white transition-organic">Order Online</a></li>
+                        <li><a href="private_dining.html" class="text-white/70 hover:text-white transition-organic">Private Dining</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-playfair font-semibold text-lg mb-6 text-primary-400">Visit Us</h4>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-primary-400 mr-3 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                            </svg>
+                            <div>
+                                <p class="text-white/80">Neelambur</p>
+                                <p class="text-white/80">Coimbatore - 641062</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-primary-400 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                            </svg>
+                            <p class="text-white/80">+91 86681 81801</p>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-primary-400 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                            </svg>
+                            <p class="text-white/80">hello@kavincafe.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-white/20 mt-12 pt-8 text-center">
+                <p class="text-white/60">© 2025 Kavin Cafe. All Rights Reserved. | Crafted with ❤️ for Tamil Food Lovers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        // Special event checker
+        function checkSpecialEvents(date) {
+            const eventNotice = document.getElementById('special-event-notice');
+            const eventText = document.getElementById('event-text');
+            
+            // Mock special events data
+            const specialEvents = {
+                '2025-07-25': 'Ghazal Night with Ustad Rahman - 8:00 PM',
+                '2025-07-26': 'Weekend Chef\'s Special Menu Available',
+                '2025-07-27': 'Sunday Cultural Performance - 7:30 PM',
+                '2025-10-28': 'Diwali Festival Celebration - All Day',
+                '2025-10-29': 'Diwali Festival Celebration - All Day',
+                '2025-10-30': 'Diwali Festival Celebration - All Day'
+            };
+
+            if (specialEvents[date]) {
+                eventText.textContent = specialEvents[date];
+                eventNotice.classList.remove('hidden');
+            } else {
+                eventNotice.classList.add('hidden');
+            }
+        }
+
+        // Update seating options based on party size
+        function updateSeatingOptions(partySize) {
+            const seatingSelect = document.getElementById('seating-preference');
+            const options = seatingSelect.querySelectorAll('option');
+            
+            // Reset all options
+            options.forEach(option => {
+                option.style.display = 'block';
+                option.disabled = false;
+            });
+
+            // Adjust options based on party size
+            if (parseInt(partySize) >= 7) {
+                // Large groups - only private section and main hall
+                options.forEach(option => {
+                    if (option.value === 'window' || option.value === 'corner') {
+                        option.style.display = 'none';
+                        option.disabled = true;
+                    }
+                });
+            } else if (parseInt(partySize) >= 5) {
+                // Medium groups - no corner tables
+                options.forEach(option => {
+                    if (option.value === 'corner') {
+                        option.style.display = 'none';
+                        option.disabled = true;
+                    }
+                });
+            }
+        }
+
+        // Add dietary tag to textarea
+        function addDietaryTag(button, tag) {
+            const textarea = document.getElementById('dietary-requirements');
+            const currentValue = textarea.value;
+            
+            if (!currentValue.includes(tag)) {
+                const newValue = currentValue ? currentValue + ', ' + tag : tag;
+                textarea.value = newValue;
+                button.classList.add('bg-primary-100', 'border-primary-300');
+                button.classList.remove('bg-primary-50', 'border-primary-200');
+            }
+        }
+
+        // Handle occasion radio buttons
+        document.addEventListener('DOMContentLoaded', function() {
+            const occasionRadios = document.querySelectorAll('input[name="occasion"]');
+            
+            occasionRadios.forEach(radio => {
+                radio.addEventListener('change', function() {
+                    // Reset all radio button styles
+                    document.querySelectorAll('.occasion-radio').forEach(radioDiv => {
+                        radioDiv.querySelector('div').classList.remove('opacity-100');
+                        radioDiv.querySelector('div').classList.add('opacity-0');
+                    });
+                    
+                    // Highlight selected radio
+                    if (this.checked) {
+                        const radioDiv = this.parentElement.querySelector('.occasion-radio div');
+                        radioDiv.classList.remove('opacity-0');
+                        radioDiv.classList.add('opacity-100');
+                    }
+                });
+            });
+
+            // Set today's date as minimum
+            const dateInput = document.getElementById('reservation-date');
+            const today = new Date().toISOString().split('T')[0];
+            dateInput.setAttribute('min', today);
+            
+            // Check for special events on today's date
+            checkSpecialEvents(today);
+        });
+
+        // Form submission
+        document.getElementById('reservation-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Collect form data
+            const formData = new FormData(this);
+            const reservationData = {};
+            
+            for (let [key, value] of formData.entries()) {
+                if (reservationData[key]) {
+                    if (Array.isArray(reservationData[key])) {
+                        reservationData[key].push(value);
+                    } else {
+                        reservationData[key] = [reservationData[key], value];
+                    }
+                } else {
+                    reservationData[key] = value;
+                }
+            }
+            
+            // Show success message
+            alert('Reservation confirmed! You will receive a confirmation SMS and WhatsApp message shortly.');
+            
+            // In a real application, this would send data to the server
+            console.log('Reservation Data:', reservationData);
+            
+            // Reset form
+            this.reset();
+            document.getElementById('special-event-notice').classList.add('hidden');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

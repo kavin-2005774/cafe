@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kavin Cafe - A Flavorful Journey Across India | Coimbatore's Premier Indian Restaurant</title>
+    <meta name="description" content="Experience authentic Indian cuisine at Kavin Cafe, Neelambur. From traditional North Indian to South Indian delicacies, live ghazal nights, and cultural dining experiences." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fkavincafe9927back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.6"></script>
+</head>
+<body class="bg-background font-inter text-text-primary">
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-primary-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-10 w-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="#D2691E" stroke="#8B4513" stroke-width="2"/>
+                            <text x="20" y="26" text-anchor="middle" class="fill-white font-playfair font-bold text-lg">KC</text>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <h1 class="font-playfair font-bold text-xl text-primary-600">Kavin Cafe</h1>
+                        <p class="text-xs text-text-secondary">Tamil Cultural Dining</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="homepage.html" class="text-primary-600 font-medium border-b-2 border-primary-600 pb-1">Home</a>
+                        <a href="menu_experience.html" class="text-text-secondary hover:text-primary-600 transition-organic">Menu</a>
+                        <a href="reservation_portal.html" class="text-text-secondary hover:text-primary-600 transition-organic">Reservations</a>
+                        <a href="cultural_events.html" class="text-text-secondary hover:text-primary-600 transition-organic">Events</a>
+                        <a href="order_online.html" class="text-text-secondary hover:text-primary-600 transition-organic">Order Online</a>
+                        <a href="private_dining.html" class="text-text-secondary hover:text-primary-600 transition-organic">Private Dining</a>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-text-secondary hover:text-primary-600 focus:outline-none focus:text-primary-600" onclick="toggleMobileMenu()">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-background border-t border-primary-100">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="homepage.html" class="block px-3 py-2 text-primary-600 font-medium bg-primary-50 rounded-md">Home</a>
+                <a href="menu_experience.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Menu</a>
+                <a href="reservation_portal.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Reservations</a>
+                <a href="cultural_events.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Events</a>
+                <a href="order_online.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Order Online</a>
+                <a href="private_dining.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Private Dining</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Carousel -->
+    <section class="relative h-screen overflow-hidden">
+        <!-- Background Carousel -->
+        <div class="absolute inset-0">
+            <div id="hero-carousel" class="relative w-full h-full">
+                <!-- Slide 1 - Butter Chicken -->
+                <div class="carousel-slide active absolute inset-0">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Signature Butter Chicken" class="w-full h-full object-cover" onerror="this.src='https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                    <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-transparent"></div>
+                </div>
+                
+                <!-- Slide 2 - Biryani -->
+                <div class="carousel-slide absolute inset-0 opacity-0">
+                    <img src="https://images.pexels.com/photos/1624487/pexels-photo-1624487.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Aromatic Biryani" class="w-full h-full object-cover" onerror="this.src='https://images.pixabay.com/photos/2020/03/30/13/29/biryani-4984770_1280.jpg'; this.onerror=null;" />
+                    <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-transparent"></div>
+                </div>
+                
+                <!-- Slide 3 - Street Chaat -->
+                <div class="carousel-slide absolute inset-0 opacity-0">
+                    <img src="https://images.pixabay.com/photos/2020/05/17/04/22/indian-food-5179717_1280.jpg" alt="Street Chaat Delights" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                    <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-transparent"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 flex items-center h-full">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl">
+                    <h1 class="font-playfair text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+                        A Flavorful Journey
+                        <span class="text-accent-400">Across India</span>
+                        <br />On a Plate
+                    </h1>
+                    <p class="text-xl md:text-2xl text-white/90 mb-8 font-crimson">
+                        Where tradition meets innovation in Coimbatore's heart. Experience authentic Indian cuisine that tells stories of heritage, culture, and culinary mastery.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="reservation_portal.html" class="bg-primary-600 hover:bg-primary-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-organic shadow-warm-lg">
+                            Book Your Table
+                        </a>
+                        <a href="menu_experience.html" class="bg-white/10 backdrop-blur-sm hover:bg-white/20 text-white border border-white/30 px-8 py-4 rounded-lg font-semibold text-lg transition-organic">
+                            Explore Menu
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Music Toggle -->
+        <div class="absolute top-24 right-4 z-20">
+            <button id="music-toggle" class="bg-white/10 backdrop-blur-sm hover:bg-white/20 text-white p-3 rounded-full transition-organic" onclick="toggleMusic()">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Carousel Navigation -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex space-x-3">
+            <button class="carousel-dot active w-3 h-3 rounded-full bg-white" onclick="goToSlide(0)"></button>
+            <button class="carousel-dot w-3 h-3 rounded-full bg-white/50" onclick="goToSlide(1)"></button>
+            <button class="carousel-dot w-3 h-3 rounded-full bg-white/50" onclick="goToSlide(2)"></button>
+        </div>
+    </section>
+
+    <!-- Floating Reservation Widget -->
+    <div class="fixed bottom-6 right-6 z-40 bg-primary-600 text-white p-4 rounded-xl shadow-warm-lg max-w-sm">
+        <div class="flex items-center justify-between mb-2">
+            <h3 class="font-semibold">Available Tonight</h3>
+            <button onclick="closeReservationWidget()" class="text-white/70 hover:text-white">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                </svg>
+            </button>
+        </div>
+        <p class="text-sm text-white/80 mb-3">7:30 PM, 8:00 PM, 9:15 PM</p>
+        <a href="reservation_portal.html" class="block bg-accent-400 hover:bg-accent-500 text-primary-900 text-center py-2 px-4 rounded-lg font-semibold transition-organic">
+            Book Now
+        </a>
+    </div>
+
+    <!-- Culinary Journey Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-playfair text-4xl md:text-5xl font-bold text-text-primary mb-6">
+                    Culinary Journey Across India
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto font-crimson">
+                    Discover the rich tapestry of Indian cuisine through our regional specialties, each dish crafted with authentic recipes passed down through generations.
+                </p>
+            </div>
+
+            <!-- Interactive Regional Map -->
+            <div class="relative bg-white rounded-2xl p-8 shadow-warm-lg">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <!-- Map Illustration -->
+                    <div class="relative">
+                        <svg viewBox="0 0 400 500" class="w-full max-w-md mx-auto">
+                            <!-- India Map Outline -->
+                            <path d="M200 50 L300 100 L350 200 L320 350 L250 450 L150 450 L80 350 L50 200 L100 100 Z" fill="#FFF8F0" stroke="#D2691E" stroke-width="2"/>
+                            
+                            <!-- North India Region -->
+                            <circle cx="180" cy="150" r="30" fill="#D2691E" class="region-marker cursor-pointer hover:fill-primary-700 transition-organic" onmouseover="showRegionInfo('north')" onmouseout="hideRegionInfo()"/>
+                            <text x="180" y="155" text-anchor="middle" class="fill-white font-semibold text-sm">North</text>
+                            
+                            <!-- South India Region -->
+                            <circle cx="200" cy="350" r="30" fill="#8B4513" class="region-marker cursor-pointer hover:fill-secondary-700 transition-organic" onmouseover="showRegionInfo('south')" onmouseout="hideRegionInfo()"/>
+                            <text x="200" y="355" text-anchor="middle" class="fill-white font-semibold text-sm">South</text>
+                            
+                            <!-- Street Food Region -->
+                            <circle cx="120" cy="250" r="25" fill="#FFD700" class="region-marker cursor-pointer hover:fill-accent-500 transition-organic" onmouseover="showRegionInfo('street')" onmouseout="hideRegionInfo()"/>
+                            <text x="120" y="255" text-anchor="middle" class="fill-primary-900 font-semibold text-xs">Street</text>
+                        </svg>
+                    </div>
+
+                    <!-- Region Information -->
+                    <div class="space-y-6">
+                        <div id="region-info" class="bg-primary-50 p-6 rounded-xl">
+                            <h3 class="font-playfair text-2xl font-bold text-primary-600 mb-3">Explore Our Regions</h3>
+                            <p class="text-text-secondary mb-4">Hover over the map to discover authentic dishes from different regions of India, each with its unique flavors and cultural heritage.</p>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="text-center">
+                                    <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?q=80&w=2017&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Dal Makhani" class="w-full h-20 object-cover rounded-lg mb-2" onerror="this.src='https://images.pexels.com/photos/5560763/pexels-photo-5560763.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                    <p class="text-sm font-medium">Dal Makhani</p>
+                                </div>
+                                <div class="text-center">
+                                    <img src="https://images.pixabay.com/photos/2017/06/16/11/38/dosa-2408925_1280.jpg" alt="Masala Dosa" class="w-full h-20 object-cover rounded-lg mb-2" onerror="this.src='https://images.unsplash.com/photo-1630383249896-424e482df921?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                    <p class="text-sm font-medium">Masala Dosa</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Hidden Region Details -->
+                        <div id="north-info" class="hidden bg-primary-50 p-6 rounded-xl">
+                            <h3 class="font-playfair text-2xl font-bold text-primary-600 mb-3">North Indian Delights</h3>
+                            <p class="text-text-secondary mb-4">Rich, creamy curries and aromatic biryanis that define the royal cuisine of North India.</p>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?q=80&w=2017&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Dal Makhani" class="w-16 h-16 object-cover rounded-lg" onerror="this.src='https://images.pexels.com/photos/5560763/pexels-photo-5560763.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                <div>
+                                    <h4 class="font-semibold text-primary-600">Dal Makhani</h4>
+                                    <p class="text-sm text-text-secondary">Slow-cooked black lentils in rich tomato gravy</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="south-info" class="hidden bg-secondary-50 p-6 rounded-xl">
+                            <h3 class="font-playfair text-2xl font-bold text-secondary-600 mb-3">South Indian Classics</h3>
+                            <p class="text-text-secondary mb-4">Light, flavorful dishes with coconut, curry leaves, and traditional fermented batters.</p>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://images.pixabay.com/photos/2017/06/16/11/38/dosa-2408925_1280.jpg" alt="Masala Dosa" class="w-16 h-16 object-cover rounded-lg" onerror="this.src='https://images.unsplash.com/photo-1630383249896-424e482df921?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <div>
+                                    <h4 class="font-semibold text-secondary-600">Masala Dosa</h4>
+                                    <p class="text-sm text-text-secondary">Crispy crepe with spiced potato filling</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="street-info" class="hidden bg-accent-50 p-6 rounded-xl">
+                            <h3 class="font-playfair text-2xl font-bold text-accent-600 mb-3">Street Food Favorites</h3>
+                            <p class="text-text-secondary mb-4">Bold, tangy flavors that capture the essence of Indian street food culture.</p>
+                            <div class="flex items-center space-x-4">
+                                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Pani Puri" class="w-16 h-16 object-cover rounded-lg" onerror="this.src='https://images.pixabay.com/photos/2020/05/17/04/22/indian-food-5179717_1280.jpg'; this.onerror=null;" />
+                                <div>
+                                    <h4 class="font-semibold text-accent-700">Pani Puri</h4>
+                                    <p class="text-sm text-text-secondary">Crispy shells with tangy tamarind water</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tonight's Experience Section -->
+    <section class="py-20 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-playfair text-4xl md:text-5xl font-bold text-text-primary mb-6">
+                    Tonight's Experience
+                </h2>
+                <p class="text-xl text-text-secondary max-w-2xl mx-auto font-crimson">
+                    Immerse yourself in the cultural richness of India with live performances and authentic dining experiences.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-warm-lg overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-2">
+                    <!-- Event Image -->
+                    <div class="relative h-64 lg:h-auto">
+                        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Live Ghazal Performance" class="w-full h-full object-cover" onerror="this.src='https://images.pexels.com/photos/1190297/pexels-photo-1190297.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <span class="bg-primary-600 px-3 py-1 rounded-full text-sm font-medium">Live Tonight</span>
+                        </div>
+                    </div>
+
+                    <!-- Event Details -->
+                    <div class="p-8">
+                        <div class="flex items-center mb-4">
+                            <svg class="w-6 h-6 text-primary-600 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                            <span class="text-success-600 font-semibold">Available Tonight</span>
+                        </div>
+                        
+                        <h3 class="font-playfair text-3xl font-bold text-text-primary mb-4">
+                            Ghazal Night with Ustad Rahman
+                        </h3>
+                        
+                        <p class="text-text-secondary mb-6 leading-relaxed">
+                            Experience the soul-stirring melodies of classical ghazals while savoring our signature dishes. Tonight features renowned artist Ustad Rahman performing timeless classics in an intimate setting.
+                        </p>
+                        
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-center text-text-secondary">
+                                <svg class="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.5 6L12 10.5 8.5 8 12 5.5 15.5 8zM12 17.5l-4.5-2.5V12l4.5 2.5L16.5 12v3l-4.5 2.5z"/>
+                                </svg>
+                                <span>8:00 PM - 10:30 PM</span>
+                            </div>
+                            <div class="flex items-center text-text-secondary">
+                                <svg class="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                                </svg>
+                                <span>Main Dining Hall</span>
+                            </div>
+                            <div class="flex items-center text-text-secondary">
+                                <svg class="w-5 h-5 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/>
+                                    <path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+                                </svg>
+                                <span>₹1,500 per person (includes dinner)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a href="cultural_events.html" class="bg-primary-600 hover:bg-primary-700 text-white px-6 py-3 rounded-lg font-semibold text-center transition-organic">
+                                Book Experience
+                            </a>
+                            <a href="cultural_events.html" class="border border-primary-600 text-primary-600 hover:bg-primary-50 px-6 py-3 rounded-lg font-semibold text-center transition-organic">
+                                View All Events
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-playfair text-4xl md:text-5xl font-bold text-text-primary mb-6">
+                    Stories from Our Family
+                </h2>
+                <p class="text-xl text-text-secondary max-w-2xl mx-auto font-crimson">
+                    Discover why Kavin Cafe has become Coimbatore's beloved destination for authentic Indian dining experiences.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-warm">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Rajesh Kumar" class="w-12 h-12 rounded-full object-cover mr-4" onerror="this.src='https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div>
+                            <h4 class="font-semibold text-text-primary">Rajesh Kumar</h4>
+                            <p class="text-sm text-text-secondary">Regular Customer</p>
+                        </div>
+                    </div>
+                    <div class="flex mb-3">
+                        <svg class="w-5 h-5 text-accent-400 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent-400 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent-400 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent-400 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent-400 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <p class="text-text-secondary italic">
+                        "The butter chicken here reminds me of my grandmother's cooking. It's not just a meal, it's a journey back home. The ghazal nights add such a beautiful touch to the dining experience."
+                    </p>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-warm">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616c9c0e8e5?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Priya Sharma" class="w-12 h-12 rounded-full object-cover mr-4" onerror="this.src='https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div>
+                            <h4 class="font-semibold text-text-primary">Priya Sharma</h4>
+                            <p class="text-sm text-text-secondary">Food Blogger</p>
+                        </div>
+                    </div>
+                    <div class="flex mb-3">
+                        <svg class="w-5 h-5 text-accent-400 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent-400 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent-400 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent-400 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent-400 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <p class="text-text-secondary italic">
+                        "Kavin Cafe has mastered the art of storytelling through food. Each dish comes with its heritage, and the presentation is Instagram-worthy. A must-visit in Neelambur!"
+                    </p>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-warm">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Michael Johnson" class="w-12 h-12 rounded-full object-cover mr-4" onerror="this.src='https://images.pixabay.com/photos/2016/11/21/12/42/beard-1845166_1280.jpg'; this.onerror=null;" />
+                        <div>
+                            <h4 class="font-semibold text-text-primary">Michael Johnson</h4>
+                            <p class="text-sm text-text-secondary">Tourist from USA</p>
+                        </div>
+                    </div>
+                    <div class="flex mb-3">
+                        <svg class="w-5 h-5 text-accent-400 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent-400 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent-400 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent-400 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg class="w-5 h-5 text-accent-400 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <p class="text-text-secondary italic">
+                        "This was my first authentic Indian dining experience, and it exceeded all expectations. The staff explained each dish's origin, making it educational and delicious. Highly recommended!"
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Feed Section -->
+    <section class="py-20 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-playfair text-4xl md:text-5xl font-bold text-text-primary mb-6">
+                    #kavincafecoimbatore
+                </h2>
+                <p class="text-xl text-text-secondary max-w-2xl mx-auto font-crimson">
+                    Share your culinary journey with us and become part of our growing food community.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <!-- Instagram Post 1 -->
+                <div class="relative group cursor-pointer overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Customer food photo" class="w-full h-48 object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-organic flex items-center justify-center">
+                        <svg class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-organic" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Instagram Post 2 -->
+                <div class="relative group cursor-pointer overflow-hidden rounded-lg">
+                    <img src="https://images.pexels.com/photos/1624487/pexels-photo-1624487.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Customer food photo" class="w-full h-48 object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.pixabay.com/photos/2020/03/30/13/29/biryani-4984770_1280.jpg'; this.onerror=null;" />
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-organic flex items-center justify-center">
+                        <svg class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-organic" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Instagram Post 3 -->
+                <div class="relative group cursor-pointer overflow-hidden rounded-lg">
+                    <img src="https://images.pixabay.com/photos/2020/05/17/04/22/indian-food-5179717_1280.jpg" alt="Customer food photo" class="w-full h-48 object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-organic flex items-center justify-center">
+                        <svg class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-organic" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Instagram Post 4 -->
+                <div class="relative group cursor-pointer overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?q=80&w=2017&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Customer food photo" class="w-full h-48 object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.pexels.com/photos/5560763/pexels-photo-5560763.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-organic flex items-center justify-center">
+                        <svg class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-organic" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-8">
+                <a href="https://instagram.com/kavincafecoimbatore" target="_blank" class="inline-flex items-center bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white px-6 py-3 rounded-lg font-semibold transition-organic">
+                    <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                    Follow @kavincafecoimbatore
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Brand Info -->
+                <div class="lg:col-span-2">
+                    <div class="flex items-center mb-6">
+                        <svg class="h-12 w-12" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="#D2691E" stroke="#8B4513" stroke-width="2"/>
+                            <text x="20" y="26" text-anchor="middle" class="fill-white font-playfair font-bold text-lg">KC</text>
+                        </svg>
+                        <div class="ml-4">
+                            <h3 class="font-playfair font-bold text-2xl text-primary-400">Kavin Cafe</h3>
+                            <p class="text-white/70">Tamil Cultural Dining Experience</p>
+                        </div>
+                    </div>
+                    <p class="text-white/80 mb-6 max-w-md leading-relaxed">
+                        Experience the soul of India through our authentic cuisine, cultural performances, and warm hospitality. Every dish tells a story, every visit creates memories.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="https://facebook.com/kavincafe" target="_blank" class="text-white/70 hover:text-primary-400 transition-organic">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com/kavincafecoimbatore" target="_blank" class="text-white/70 hover:text-primary-400 transition-organic">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="https://twitter.com/kavincafe" target="_blank" class="text-white/70 hover:text-primary-400 transition-organic">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-playfair font-semibold text-lg mb-6 text-primary-400">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="menu_experience.html" class="text-white/70 hover:text-white transition-organic">Menu</a></li>
+                        <li><a href="reservation_portal.html" class="text-white/70 hover:text-white transition-organic">Reservations</a></li>
+                        <li><a href="cultural_events.html" class="text-white/70 hover:text-white transition-organic">Events</a></li>
+                        <li><a href="order_online.html" class="text-white/70 hover:text-white transition-organic">Order Online</a></li>
+                        <li><a href="private_dining.html" class="text-white/70 hover:text-white transition-organic">Private Dining</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-playfair font-semibold text-lg mb-6 text-primary-400">Visit Us</h4>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-primary-400 mr-3 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                            </svg>
+                            <div>
+                                <p class="text-white/80">Neelambur</p>
+                                <p class="text-white/80">Coimbatore - 641062</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-primary-400 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                            </svg>
+                            <p class="text-white/80">+91 86681 81801</p>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-primary-400 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                            </svg>
+                            <p class="text-white/80">hello@kavincafe.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-white/20 mt-12 pt-8 text-center">
+                <p class="text-white/60">© 2025 Kavin Cafe. All Rights Reserved. | Crafted with ❤️ for Tamil Food Lovers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        // Hero carousel functionality
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-slide');
+        const dots = document.querySelectorAll('.carousel-dot');
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.style.opacity = i === index ? '1' : '0';
+            });
+            dots.forEach((dot, i) => {
+                dot.classList.toggle('active', i === index);
+            });
+        }
+
+        function goToSlide(index) {
+            currentSlide = index;
+            showSlide(currentSlide);
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % slides.length;
+            showSlide(currentSlide);
+        }
+
+        // Auto-advance carousel
+        setInterval(nextSlide, 5000);
+
+        // Region info functionality
+        function showRegionInfo(region) {
+            // Hide all region info
+            document.getElementById('region-info').style.display = 'none';
+            document.getElementById('north-info').style.display = 'none';
+            document.getElementById('south-info').style.display = 'none';
+            document.getElementById('street-info').style.display = 'none';
+            
+            // Show selected region info
+            document.getElementById(region + '-info').style.display = 'block';
+        }
+
+        function hideRegionInfo() {
+            // Hide all region info
+            document.getElementById('north-info').style.display = 'none';
+            document.getElementById('south-info').style.display = 'none';
+            document.getElementById('street-info').style.display = 'none';
+            
+            // Show default info
+            document.getElementById('region-info').style.display = 'block';
+        }
+
+        // Music toggle functionality
+        let musicPlaying = false;
+        function toggleMusic() {
+            const button = document.getElementById('music-toggle');
+            if (musicPlaying) {
+                button.innerHTML = '<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>';
+                musicPlaying = false;
+            } else {
+                button.innerHTML = '<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M4.27 3L3 4.27l9 9v.28c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4v-1.73L19.73 21 21 19.73 4.27 3zM14 7h4V3h-6v5.18l2 2z"/></svg>';
+                musicPlaying = true;
+            }
+        }
+
+        // Close reservation widget
+        function closeReservationWidget() {
+            document.querySelector('.fixed.bottom-6.right-6').style.display = 'none';
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

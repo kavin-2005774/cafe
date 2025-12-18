@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu Experience - Kavin Cafe | Authentic Indian Cuisine with Cultural Stories</title>
+    <meta name="description" content="Explore Kavin Cafe's interactive menu featuring authentic Indian dishes from across regions. Filter by dietary preferences, discover ingredient stories, and build your perfect feast." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fkavincafe9927back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.6"></script>
+</head>
+<body class="bg-background font-inter text-text-primary">
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-primary-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-10 w-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="#D2691E" stroke="#8B4513" stroke-width="2"/>
+                            <text x="20" y="26" text-anchor="middle" class="fill-white font-playfair font-bold text-lg">KC</text>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <h1 class="font-playfair font-bold text-xl text-primary-600">Kavin Cafe</h1>
+                        <p class="text-xs text-text-secondary">Tamil Cultural Dining</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="homepage.html" class="text-text-secondary hover:text-primary-600 transition-organic">Home</a>
+                        <a href="menu_experience.html" class="text-primary-600 font-medium border-b-2 border-primary-600 pb-1">Menu</a>
+                        <a href="reservation_portal.html" class="text-text-secondary hover:text-primary-600 transition-organic">Reservations</a>
+                        <a href="cultural_events.html" class="text-text-secondary hover:text-primary-600 transition-organic">Events</a>
+                        <a href="order_online.html" class="text-text-secondary hover:text-primary-600 transition-organic">Order Online</a>
+                        <a href="private_dining.html" class="text-text-secondary hover:text-primary-600 transition-organic">Private Dining</a>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="text-text-secondary hover:text-primary-600 focus:outline-none focus:text-primary-600" onclick="toggleMobileMenu()">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-background border-t border-primary-100">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="homepage.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Home</a>
+                <a href="menu_experience.html" class="block px-3 py-2 text-primary-600 font-medium bg-primary-50 rounded-md">Menu</a>
+                <a href="reservation_portal.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Reservations</a>
+                <a href="cultural_events.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Events</a>
+                <a href="order_online.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Order Online</a>
+                <a href="private_dining.html" class="block px-3 py-2 text-text-secondary hover:text-primary-600 hover:bg-primary-50 rounded-md transition-organic">Private Dining</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-16 pb-12 bg-gradient-to-br from-primary-50 to-accent-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="font-playfair text-4xl md:text-6xl font-bold text-text-primary mb-6">
+                    Culinary Stories
+                    <span class="text-primary-600">Await Discovery</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-text-secondary mb-8 max-w-3xl mx-auto font-crimson">
+                    Every dish carries the soul of India's diverse regions. Explore our interactive menu where tradition meets innovation, and every flavor tells a story.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button onclick="scrollToMenu()" class="bg-primary-600 hover:bg-primary-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-organic shadow-warm-lg">
+                        Explore Menu
+                    </button>
+                    <a href="order_online.html" class="bg-white hover:bg-primary-50 text-primary-600 border border-primary-600 px-8 py-4 rounded-lg font-semibold text-lg transition-organic">
+                        Order Online
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Filters & Search -->
+    <section id="menu-section" class="py-12 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Filter Controls -->
+            <div class="bg-white rounded-2xl p-6 shadow-warm-lg mb-8">
+                <div class="flex flex-col lg:flex-row gap-6">
+                    <!-- Search Bar -->
+                    <div class="flex-1">
+                        <div class="relative">
+                            <input type="text" id="menu-search" placeholder="Search dishes, ingredients, or regions..." class="w-full pl-12 pr-4 py-3 border border-primary-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent" />
+                            <svg class="absolute left-4 top-3.5 h-5 w-5 text-text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Region Filter -->
+                    <div class="flex flex-wrap gap-2">
+                        <button onclick="filterByRegion('all')" class="filter-btn active px-4 py-2 rounded-lg font-medium transition-organic bg-primary-600 text-white">
+                            All Regions
+                        </button>
+                        <button onclick="filterByRegion('north')" class="filter-btn px-4 py-2 rounded-lg font-medium transition-organic bg-white text-text-secondary border border-primary-200 hover:bg-primary-50">
+                            North Indian
+                        </button>
+                        <button onclick="filterByRegion('south')" class="filter-btn px-4 py-2 rounded-lg font-medium transition-organic bg-white text-text-secondary border border-primary-200 hover:bg-primary-50">
+                            South Indian
+                        </button>
+                        <button onclick="filterByRegion('street')" class="filter-btn px-4 py-2 rounded-lg font-medium transition-organic bg-white text-text-secondary border border-primary-200 hover:bg-primary-50">
+                            Street Food
+                        </button>
+                        <button onclick="filterByRegion('indo-chinese')" class="filter-btn px-4 py-2 rounded-lg font-medium transition-organic bg-white text-text-secondary border border-primary-200 hover:bg-primary-50">
+                            Indo-Chinese
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dietary & Spice Filters -->
+                <div class="flex flex-col sm:flex-row gap-4 mt-6 pt-6 border-t border-primary-100">
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-sm font-medium text-text-secondary mr-2">Dietary:</span>
+                        <button onclick="toggleDietaryFilter('vegetarian')" class="dietary-filter px-3 py-1 text-sm rounded-full border border-success-200 text-success-600 hover:bg-success-50 transition-organic">
+                            🌱 Vegetarian
+                        </button>
+                        <button onclick="toggleDietaryFilter('jain')" class="dietary-filter px-3 py-1 text-sm rounded-full border border-accent-200 text-accent-700 hover:bg-accent-50 transition-organic">
+                            🙏 Jain
+                        </button>
+                        <button onclick="toggleDietaryFilter('gluten-free')" class="dietary-filter px-3 py-1 text-sm rounded-full border border-secondary-200 text-secondary-600 hover:bg-secondary-50 transition-organic">
+                            🌾 Gluten-Free
+                        </button>
+                    </div>
+                    
+                    <div class="flex items-center gap-2">
+                        <span class="text-sm font-medium text-text-secondary">Spice Level:</span>
+                        <div class="flex gap-1">
+                            <button onclick="filterBySpice(1)" class="spice-filter w-6 h-6 rounded-full bg-success-200 hover:bg-success-300 transition-organic" data-spice="1"></button>
+                            <button onclick="filterBySpice(2)" class="spice-filter w-6 h-6 rounded-full bg-warning-200 hover:bg-warning-300 transition-organic" data-spice="2"></button>
+                            <button onclick="filterBySpice(3)" class="spice-filter w-6 h-6 rounded-full bg-error-200 hover:bg-error-300 transition-organic" data-spice="3"></button>
+                        </div>
+                        <button onclick="clearSpiceFilter()" class="text-xs text-text-secondary hover:text-primary-600 ml-2">Clear</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chef's Recommendations -->
+            <div class="mb-12">
+                <div class="flex items-center justify-between mb-6">
+                    <h2 class="font-playfair text-3xl font-bold text-text-primary">Chef's Recommendations</h2>
+                    <span class="text-sm text-text-secondary bg-accent-100 px-3 py-1 rounded-full">Updated Daily</span>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Chef's Special 1 -->
+                    <div class="bg-white rounded-xl shadow-warm overflow-hidden group cursor-pointer" onclick="showDishDetails('butter-chicken-special')">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Chef's Special Butter Chicken" class="w-full h-full object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                            <div class="absolute top-3 left-3">
+                                <span class="bg-accent-400 text-primary-900 px-2 py-1 rounded-full text-xs font-semibold">Chef's Special</span>
+                            </div>
+                            <div class="absolute top-3 right-3 flex gap-1">
+                                <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                <span class="w-3 h-3 rounded-full bg-gray-200"></span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Royal Butter Chicken</h3>
+                            <p class="text-text-secondary text-sm mb-3">Tender chicken in rich tomato-cashew gravy, perfected over three generations</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-bold text-primary-600">₹485</span>
+                                <button onclick="addToCart('butter-chicken-special')" class="bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-organic">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chef's Special 2 -->
+                    <div class="bg-white rounded-xl shadow-warm overflow-hidden group cursor-pointer" onclick="showDishDetails('biryani-special')">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="https://images.pexels.com/photos/1624487/pexels-photo-1624487.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Hyderabadi Biryani" class="w-full h-full object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.pixabay.com/photos/2020/03/30/13/29/biryani-4984770_1280.jpg'; this.onerror=null;" />
+                            <div class="absolute top-3 left-3">
+                                <span class="bg-accent-400 text-primary-900 px-2 py-1 rounded-full text-xs font-semibold">Chef's Special</span>
+                            </div>
+                            <div class="absolute top-3 right-3 flex gap-1">
+                                <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                <span class="w-3 h-3 rounded-full bg-gray-200"></span>
+                                <span class="w-3 h-3 rounded-full bg-gray-200"></span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Hyderabadi Dum Biryani</h3>
+                            <p class="text-text-secondary text-sm mb-3">Aromatic basmati rice layered with marinated mutton, slow-cooked to perfection</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-bold text-primary-600">₹625</span>
+                                <button onclick="addToCart('biryani-special')" class="bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-organic">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chef's Special 3 -->
+                    <div class="bg-white rounded-xl shadow-warm overflow-hidden group cursor-pointer" onclick="showDishDetails('dosa-special')">
+                        <div class="relative h-48 overflow-hidden">
+                            <img src="https://images.pixabay.com/photos/2017/06/16/11/38/dosa-2408925_1280.jpg" alt="Mysore Masala Dosa" class="w-full h-full object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.unsplash.com/photo-1630383249896-424e482df921?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                            <div class="absolute top-3 left-3">
+                                <span class="bg-accent-400 text-primary-900 px-2 py-1 rounded-full text-xs font-semibold">Chef's Special</span>
+                            </div>
+                            <div class="absolute top-3 right-3 flex gap-1">
+                                <span class="w-3 h-3 rounded-full bg-error-400"></span>
+                                <span class="w-3 h-3 rounded-full bg-error-400"></span>
+                                <span class="w-3 h-3 rounded-full bg-error-400"></span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Mysore Masala Dosa</h3>
+                            <p class="text-text-secondary text-sm mb-3">Crispy fermented crepe with spicy red chutney and potato filling</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-bold text-primary-600">₹285</span>
+                                <button onclick="addToCart('dosa-special')" class="bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-organic">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu Categories -->
+            <div class="space-y-12">
+                <!-- North Indian Section -->
+                <div class="menu-category" data-region="north">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="font-playfair text-3xl font-bold text-text-primary">North Indian Classics</h2>
+                        <div class="text-sm text-text-secondary">Rich, creamy curries from the royal kitchens</div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Dal Makhani -->
+                        <div class="dish-card bg-white rounded-xl shadow-warm overflow-hidden group cursor-pointer" data-dietary="vegetarian" data-spice="2" onclick="showDishDetails('dal-makhani')">
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?q=80&w=2017&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Dal Makhani" class="w-full h-full object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.pexels.com/photos/5560763/pexels-photo-5560763.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                <div class="absolute top-3 right-3 flex gap-1">
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-gray-200"></span>
+                                </div>
+                                <div class="absolute bottom-3 left-3">
+                                    <span class="bg-success-100 text-success-600 px-2 py-1 rounded-full text-xs">🌱 Vegetarian</span>
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Dal Makhani</h3>
+                                <p class="text-text-secondary text-sm mb-3">Slow-cooked black lentils in rich tomato-butter gravy, simmered overnight</p>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-2xl font-bold text-primary-600">₹325</span>
+                                    <div class="text-xs text-text-secondary">Serves 2-3</div>
+                                </div>
+                                <div class="flex gap-2">
+                                    <button onclick="addToCart('dal-makhani')" class="flex-1 bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-organic">
+                                        Add to Cart
+                                    </button>
+                                    <button onclick="addToFavorites('dal-makhani')" class="p-2 border border-primary-200 rounded-lg hover:bg-primary-50 transition-organic">
+                                        <svg class="w-5 h-5 text-text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Paneer Tikka Masala -->
+                        <div class="dish-card bg-white rounded-xl shadow-warm overflow-hidden group cursor-pointer" data-dietary="vegetarian" data-spice="2" onclick="showDishDetails('paneer-tikka-masala')">
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Paneer Tikka Masala" class="w-full h-full object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <div class="absolute top-3 right-3 flex gap-1">
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-gray-200"></span>
+                                </div>
+                                <div class="absolute bottom-3 left-3">
+                                    <span class="bg-success-100 text-success-600 px-2 py-1 rounded-full text-xs">🌱 Vegetarian</span>
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Paneer Tikka Masala</h3>
+                                <p class="text-text-secondary text-sm mb-3">Grilled cottage cheese cubes in creamy tomato-onion gravy with aromatic spices</p>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-2xl font-bold text-primary-600">₹385</span>
+                                    <div class="text-xs text-text-secondary">Serves 2</div>
+                                </div>
+                                <div class="flex gap-2">
+                                    <button onclick="addToCart('paneer-tikka-masala')" class="flex-1 bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-organic">
+                                        Add to Cart
+                                    </button>
+                                    <button onclick="addToFavorites('paneer-tikka-masala')" class="p-2 border border-primary-200 rounded-lg hover:bg-primary-50 transition-organic">
+                                        <svg class="w-5 h-5 text-text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Chicken Tikka Masala -->
+                        <div class="dish-card bg-white rounded-xl shadow-warm overflow-hidden group cursor-pointer" data-spice="2" onclick="showDishDetails('chicken-tikka-masala')">
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="https://images.pixabay.com/photos/2020/05/17/04/22/indian-food-5179717_1280.jpg" alt="Chicken Tikka Masala" class="w-full h-full object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <div class="absolute top-3 right-3 flex gap-1">
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-gray-200"></span>
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Chicken Tikka Masala</h3>
+                                <p class="text-text-secondary text-sm mb-3">Tender chicken tikka pieces in rich, creamy tomato-based curry</p>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-2xl font-bold text-primary-600">₹425</span>
+                                    <div class="text-xs text-text-secondary">Serves 2</div>
+                                </div>
+                                <div class="flex gap-2">
+                                    <button onclick="addToCart('chicken-tikka-masala')" class="flex-1 bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-organic">
+                                        Add to Cart
+                                    </button>
+                                    <button onclick="addToFavorites('chicken-tikka-masala')" class="p-2 border border-primary-200 rounded-lg hover:bg-primary-50 transition-organic">
+                                        <svg class="w-5 h-5 text-text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- South Indian Section -->
+                <div class="menu-category" data-region="south">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="font-playfair text-3xl font-bold text-text-primary">South Indian Delights</h2>
+                        <div class="text-sm text-text-secondary">Light, flavorful dishes with coconut and curry leaves</div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Sambar -->
+                        <div class="dish-card bg-white rounded-xl shadow-warm overflow-hidden group cursor-pointer" data-dietary="vegetarian" data-spice="2" onclick="showDishDetails('sambar')">
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1630383249896-424e482df921?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Sambar" class="w-full h-full object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.pixabay.com/photos/2017/06/16/11/38/dosa-2408925_1280.jpg'; this.onerror=null;" />
+                                <div class="absolute top-3 right-3 flex gap-1">
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-gray-200"></span>
+                                </div>
+                                <div class="absolute bottom-3 left-3">
+                                    <span class="bg-success-100 text-success-600 px-2 py-1 rounded-full text-xs">🌱 Vegetarian</span>
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Traditional Sambar</h3>
+                                <p class="text-text-secondary text-sm mb-3">Tangy lentil curry with vegetables, tamarind, and aromatic South Indian spices</p>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-2xl font-bold text-primary-600">₹185</span>
+                                    <div class="text-xs text-text-secondary">Serves 2</div>
+                                </div>
+                                <div class="flex gap-2">
+                                    <button onclick="addToCart('sambar')" class="flex-1 bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-organic">
+                                        Add to Cart
+                                    </button>
+                                    <button onclick="addToFavorites('sambar')" class="p-2 border border-primary-200 rounded-lg hover:bg-primary-50 transition-organic">
+                                        <svg class="w-5 h-5 text-text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Coconut Rice -->
+                        <div class="dish-card bg-white rounded-xl shadow-warm overflow-hidden group cursor-pointer" data-dietary="vegetarian gluten-free" data-spice="1" onclick="showDishDetails('coconut-rice')">
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="https://images.pexels.com/photos/5560763/pexels-photo-5560763.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Coconut Rice" class="w-full h-full object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?q=80&w=2017&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <div class="absolute top-3 right-3 flex gap-1">
+                                    <span class="w-3 h-3 rounded-full bg-success-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-gray-200"></span>
+                                    <span class="w-3 h-3 rounded-full bg-gray-200"></span>
+                                </div>
+                                <div class="absolute bottom-3 left-3 flex gap-1">
+                                    <span class="bg-success-100 text-success-600 px-2 py-1 rounded-full text-xs">🌱 Vegetarian</span>
+                                    <span class="bg-secondary-100 text-secondary-600 px-2 py-1 rounded-full text-xs">🌾 Gluten-Free</span>
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Coconut Rice</h3>
+                                <p class="text-text-secondary text-sm mb-3">Fragrant basmati rice cooked with fresh coconut, curry leaves, and mustard seeds</p>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-2xl font-bold text-primary-600">₹225</span>
+                                    <div class="text-xs text-text-secondary">Serves 1-2</div>
+                                </div>
+                                <div class="flex gap-2">
+                                    <button onclick="addToCart('coconut-rice')" class="flex-1 bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-organic">
+                                        Add to Cart
+                                    </button>
+                                    <button onclick="addToFavorites('coconut-rice')" class="p-2 border border-primary-200 rounded-lg hover:bg-primary-50 transition-organic">
+                                        <svg class="w-5 h-5 text-text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Rasam -->
+                        <div class="dish-card bg-white rounded-xl shadow-warm overflow-hidden group cursor-pointer" data-dietary="vegetarian gluten-free" data-spice="3" onclick="showDishDetails('rasam')">
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="https://images.pixabay.com/photos/2020/03/30/13/29/biryani-4984770_1280.jpg" alt="Rasam" class="w-full h-full object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.pexels.com/photos/1624487/pexels-photo-1624487.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                <div class="absolute top-3 right-3 flex gap-1">
+                                    <span class="w-3 h-3 rounded-full bg-error-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-error-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-error-400"></span>
+                                </div>
+                                <div class="absolute bottom-3 left-3 flex gap-1">
+                                    <span class="bg-success-100 text-success-600 px-2 py-1 rounded-full text-xs">🌱 Vegetarian</span>
+                                    <span class="bg-secondary-100 text-secondary-600 px-2 py-1 rounded-full text-xs">🌾 Gluten-Free</span>
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Spicy Rasam</h3>
+                                <p class="text-text-secondary text-sm mb-3">Tangy tamarind soup with tomatoes, black pepper, and traditional spice blend</p>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-2xl font-bold text-primary-600">₹165</span>
+                                    <div class="text-xs text-text-secondary">Serves 2</div>
+                                </div>
+                                <div class="flex gap-2">
+                                    <button onclick="addToCart('rasam')" class="flex-1 bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-organic">
+                                        Add to Cart
+                                    </button>
+                                    <button onclick="addToFavorites('rasam')" class="p-2 border border-primary-200 rounded-lg hover:bg-primary-50 transition-organic">
+                                        <svg class="w-5 h-5 text-text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Street Food Section -->
+                <div class="menu-category" data-region="street">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="font-playfair text-3xl font-bold text-text-primary">Street Food Favorites</h2>
+                        <div class="text-sm text-text-secondary">Bold, tangy flavors from India's bustling streets</div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Pani Puri -->
+                        <div class="dish-card bg-white rounded-xl shadow-warm overflow-hidden group cursor-pointer" data-dietary="vegetarian" data-spice="2" onclick="showDishDetails('pani-puri')">
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Pani Puri" class="w-full h-full object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.pixabay.com/photos/2020/05/17/04/22/indian-food-5179717_1280.jpg'; this.onerror=null;" />
+                                <div class="absolute top-3 right-3 flex gap-1">
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-gray-200"></span>
+                                </div>
+                                <div class="absolute bottom-3 left-3">
+                                    <span class="bg-success-100 text-success-600 px-2 py-1 rounded-full text-xs">🌱 Vegetarian</span>
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Pani Puri</h3>
+                                <p class="text-text-secondary text-sm mb-3">Crispy hollow shells filled with spiced water, tamarind chutney, and chickpeas</p>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-2xl font-bold text-primary-600">₹125</span>
+                                    <div class="text-xs text-text-secondary">6 pieces</div>
+                                </div>
+                                <div class="flex gap-2">
+                                    <button onclick="addToCart('pani-puri')" class="flex-1 bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-organic">
+                                        Add to Cart
+                                    </button>
+                                    <button onclick="addToFavorites('pani-puri')" class="p-2 border border-primary-200 rounded-lg hover:bg-primary-50 transition-organic">
+                                        <svg class="w-5 h-5 text-text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bhel Puri -->
+                        <div class="dish-card bg-white rounded-xl shadow-warm overflow-hidden group cursor-pointer" data-dietary="vegetarian" data-spice="2" onclick="showDishDetails('bhel-puri')">
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Bhel Puri" class="w-full h-full object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <div class="absolute top-3 right-3 flex gap-1">
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-gray-200"></span>
+                                </div>
+                                <div class="absolute bottom-3 left-3">
+                                    <span class="bg-success-100 text-success-600 px-2 py-1 rounded-full text-xs">🌱 Vegetarian</span>
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Bhel Puri</h3>
+                                <p class="text-text-secondary text-sm mb-3">Crunchy puffed rice mixed with sev, chutneys, onions, and fresh herbs</p>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-2xl font-bold text-primary-600">₹95</span>
+                                    <div class="text-xs text-text-secondary">1 plate</div>
+                                </div>
+                                <div class="flex gap-2">
+                                    <button onclick="addToCart('bhel-puri')" class="flex-1 bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-organic">
+                                        Add to Cart
+                                    </button>
+                                    <button onclick="addToFavorites('bhel-puri')" class="p-2 border border-primary-200 rounded-lg hover:bg-primary-50 transition-organic">
+                                        <svg class="w-5 h-5 text-text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Aloo Tikki -->
+                        <div class="dish-card bg-white rounded-xl shadow-warm overflow-hidden group cursor-pointer" data-dietary="vegetarian jain" data-spice="2" onclick="showDishDetails('aloo-tikki')">
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="https://images.pixabay.com/photos/2020/05/17/04/22/indian-food-5179717_1280.jpg" alt="Aloo Tikki" class="w-full h-full object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <div class="absolute top-3 right-3 flex gap-1">
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-gray-200"></span>
+                                </div>
+                                <div class="absolute bottom-3 left-3 flex gap-1">
+                                    <span class="bg-success-100 text-success-600 px-2 py-1 rounded-full text-xs">🌱 Vegetarian</span>
+                                    <span class="bg-accent-100 text-accent-700 px-2 py-1 rounded-full text-xs">🙏 Jain</span>
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Aloo Tikki Chaat</h3>
+                                <p class="text-text-secondary text-sm mb-3">Crispy potato patties topped with yogurt, chutneys, and fresh pomegranate</p>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-2xl font-bold text-primary-600">₹145</span>
+                                    <div class="text-xs text-text-secondary">2 pieces</div>
+                                </div>
+                                <div class="flex gap-2">
+                                    <button onclick="addToCart('aloo-tikki')" class="flex-1 bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-organic">
+                                        Add to Cart
+                                    </button>
+                                    <button onclick="addToFavorites('aloo-tikki')" class="p-2 border border-primary-200 rounded-lg hover:bg-primary-50 transition-organic">
+                                        <svg class="w-5 h-5 text-text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Indo-Chinese Section -->
+                <div class="menu-category" data-region="indo-chinese">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="font-playfair text-3xl font-bold text-text-primary">Indo-Chinese Fusion</h2>
+                        <div class="text-sm text-text-secondary">Bold fusion flavors with Indian spices</div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Hakka Noodles -->
+                        <div class="dish-card bg-white rounded-xl shadow-warm overflow-hidden group cursor-pointer" data-dietary="vegetarian" data-spice="2" onclick="showDishDetails('hakka-noodles')">
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?q=80&w=2017&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Hakka Noodles" class="w-full h-full object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.pexels.com/photos/5560763/pexels-photo-5560763.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                <div class="absolute top-3 right-3 flex gap-1">
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-gray-200"></span>
+                                </div>
+                                <div class="absolute bottom-3 left-3">
+                                    <span class="bg-success-100 text-success-600 px-2 py-1 rounded-full text-xs">🌱 Vegetarian</span>
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Veg Hakka Noodles</h3>
+                                <p class="text-text-secondary text-sm mb-3">Stir-fried noodles with fresh vegetables, soy sauce, and Indian spices</p>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-2xl font-bold text-primary-600">₹245</span>
+                                    <div class="text-xs text-text-secondary">Serves 1-2</div>
+                                </div>
+                                <div class="flex gap-2">
+                                    <button onclick="addToCart('hakka-noodles')" class="flex-1 bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-organic">
+                                        Add to Cart
+                                    </button>
+                                    <button onclick="addToFavorites('hakka-noodles')" class="p-2 border border-primary-200 rounded-lg hover:bg-primary-50 transition-organic">
+                                        <svg class="w-5 h-5 text-text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Manchurian -->
+                        <div class="dish-card bg-white rounded-xl shadow-warm overflow-hidden group cursor-pointer" data-dietary="vegetarian" data-spice="3" onclick="showDishDetails('manchurian')">
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Veg Manchurian" class="w-full h-full object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3'; this.onerror=null;" />
+                                <div class="absolute top-3 right-3 flex gap-1">
+                                    <span class="w-3 h-3 rounded-full bg-error-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-error-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-error-400"></span>
+                                </div>
+                                <div class="absolute bottom-3 left-3">
+                                    <span class="bg-success-100 text-success-600 px-2 py-1 rounded-full text-xs">🌱 Vegetarian</span>
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Veg Manchurian</h3>
+                                <p class="text-text-secondary text-sm mb-3">Crispy vegetable balls in spicy, tangy Indo-Chinese sauce</p>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-2xl font-bold text-primary-600">₹285</span>
+                                    <div class="text-xs text-text-secondary">Serves 2</div>
+                                </div>
+                                <div class="flex gap-2">
+                                    <button onclick="addToCart('manchurian')" class="flex-1 bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-organic">
+                                        Add to Cart
+                                    </button>
+                                    <button onclick="addToFavorites('manchurian')" class="p-2 border border-primary-200 rounded-lg hover:bg-primary-50 transition-organic">
+                                        <svg class="w-5 h-5 text-text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Fried Rice -->
+                        <div class="dish-card bg-white rounded-xl shadow-warm overflow-hidden group cursor-pointer" data-dietary="vegetarian" data-spice="2" onclick="showDishDetails('fried-rice')">
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="https://images.pixabay.com/photos/2020/03/30/13/29/biryani-4984770_1280.jpg" alt="Veg Fried Rice" class="w-full h-full object-cover group-hover:scale-110 transition-organic duration-500" onerror="this.src='https://images.pexels.com/photos/1624487/pexels-photo-1624487.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                                <div class="absolute top-3 right-3 flex gap-1">
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-warning-400"></span>
+                                    <span class="w-3 h-3 rounded-full bg-gray-200"></span>
+                                </div>
+                                <div class="absolute bottom-3 left-3">
+                                    <span class="bg-success-100 text-success-600 px-2 py-1 rounded-full text-xs">🌱 Vegetarian</span>
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Veg Fried Rice</h3>
+                                <p class="text-text-secondary text-sm mb-3">Wok-tossed rice with mixed vegetables, eggs, and aromatic seasonings</p>
+                                <div class="flex items-center justify-between mb-3">
+                                    <span class="text-2xl font-bold text-primary-600">₹225</span>
+                                    <div class="text-xs text-text-secondary">Serves 1-2</div>
+                                </div>
+                                <div class="flex gap-2">
+                                    <button onclick="addToCart('fried-rice')" class="flex-1 bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-organic">
+                                        Add to Cart
+                                    </button>
+                                    <button onclick="addToFavorites('fried-rice')" class="p-2 border border-primary-200 rounded-lg hover:bg-primary-50 transition-organic">
+                                        <svg class="w-5 h-5 text-text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Build Your Feast Section -->
+    <section class="py-16 bg-background">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-playfair text-4xl md:text-5xl font-bold text-text-primary mb-6">
+                    Build Your Perfect Feast
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto font-crimson">
+                    Let our culinary experts guide you in creating the perfect meal combination for your group size and preferences.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-warm-lg p-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- Feast Builder Form -->
+                    <div>
+                        <h3 class="font-playfair text-2xl font-bold text-text-primary mb-6">Tell Us About Your Gathering</h3>
+                        
+                        <div class="space-y-6">
+                            <div>
+                                <label class="block text-sm font-medium text-text-primary mb-2">Number of People</label>
+                                <div class="flex items-center space-x-4">
+                                    <button onclick="adjustGroupSize(-1)" class="w-10 h-10 rounded-full border border-primary-200 flex items-center justify-center hover:bg-primary-50 transition-organic">
+                                        <svg class="w-5 h-5 text-text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 12H4"/>
+                                        </svg>
+                                    </button>
+                                    <span id="group-size" class="text-2xl font-bold text-primary-600 min-w-[3rem] text-center">4</span>
+                                    <button onclick="adjustGroupSize(1)" class="w-10 h-10 rounded-full border border-primary-200 flex items-center justify-center hover:bg-primary-50 transition-organic">
+                                        <svg class="w-5 h-5 text-text-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-text-primary mb-2">Dietary Preferences</label>
+                                <div class="flex flex-wrap gap-2">
+                                    <button onclick="toggleFeastDietary('vegetarian')" class="feast-dietary px-4 py-2 rounded-lg border border-success-200 text-success-600 hover:bg-success-50 transition-organic">
+                                        🌱 Vegetarian Only
+                                    </button>
+                                    <button onclick="toggleFeastDietary('mixed')" class="feast-dietary active px-4 py-2 rounded-lg bg-primary-600 text-white">
+                                        🍽️ Mixed (Veg & Non-Veg)
+                                    </button>
+                                    <button onclick="toggleFeastDietary('jain')" class="feast-dietary px-4 py-2 rounded-lg border border-accent-200 text-accent-700 hover:bg-accent-50 transition-organic">
+                                        🙏 Jain Friendly
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-medium text-text-primary mb-2">Spice Preference</label>
+                                <div class="flex gap-2">
+                                    <button onclick="setFeastSpice('mild')" class="feast-spice px-4 py-2 rounded-lg border border-success-200 text-success-600 hover:bg-success-50 transition-organic">
+                                        😌 Mild
+                                    </button>
+                                    <button onclick="setFeastSpice('medium')" class="feast-spice active px-4 py-2 rounded-lg bg-warning-500 text-white">
+                                        🌶️ Medium
+                                    </button>
+                                    <button onclick="setFeastSpice('spicy')" class="feast-spice px-4 py-2 rounded-lg border border-error-200 text-error-400 hover:bg-error-50 transition-organic">
+                                        🔥 Spicy
+                                    </button>
+                                </div>
+                            </div>
+
+                            <button onclick="generateFeast()" class="w-full bg-primary-600 hover:bg-primary-700 text-white py-4 rounded-lg font-semibold text-lg transition-organic">
+                                Generate Perfect Feast
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Feast Recommendations -->
+                    <div id="feast-recommendations" class="bg-primary-50 rounded-xl p-6">
+                        <h3 class="font-playfair text-xl font-bold text-primary-600 mb-4">Your Perfect Feast</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between p-3 bg-white rounded-lg">
+                                <div>
+                                    <h4 class="font-semibold text-text-primary">Royal Butter Chicken</h4>
+                                    <p class="text-sm text-text-secondary">Main Course</p>
+                                </div>
+                                <span class="text-primary-600 font-bold">₹485</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-white rounded-lg">
+                                <div>
+                                    <h4 class="font-semibold text-text-primary">Dal Makhani</h4>
+                                    <p class="text-sm text-text-secondary">Vegetarian Main</p>
+                                </div>
+                                <span class="text-primary-600 font-bold">₹325</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-white rounded-lg">
+                                <div>
+                                    <h4 class="font-semibold text-text-primary">Garlic Naan (4 pcs)</h4>
+                                    <p class="text-sm text-text-secondary">Bread</p>
+                                </div>
+                                <span class="text-primary-600 font-bold">₹180</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-white rounded-lg">
+                                <div>
+                                    <h4 class="font-semibold text-text-primary">Basmati Rice</h4>
+                                    <p class="text-sm text-text-secondary">Rice</p>
+                                </div>
+                                <span class="text-primary-600 font-bold">₹145</span>
+                            </div>
+                            <div class="border-t pt-3 mt-4">
+                                <div class="flex items-center justify-between">
+                                    <span class="font-bold text-text-primary">Total for 4 people:</span>
+                                    <span class="text-2xl font-bold text-primary-600">₹1,135</span>
+                                </div>
+                                <p class="text-sm text-text-secondary mt-1">₹284 per person</p>
+                            </div>
+                            <button onclick="addFeastToCart()" class="w-full bg-accent-400 hover:bg-accent-500 text-primary-900 py-3 rounded-lg font-semibold transition-organic">
+                                Add Entire Feast to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wine & Lassi Pairings -->
+    <section class="py-16 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-playfair text-4xl md:text-5xl font-bold text-text-primary mb-6">
+                    Perfect Pairings
+                </h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto font-crimson">
+                    Enhance your dining experience with our sommelier-curated wine selections and traditional lassi varieties.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Wine Pairings -->
+                <div class="bg-white rounded-xl shadow-warm p-8">
+                    <h3 class="font-playfair text-2xl font-bold text-text-primary mb-6 flex items-center">
+                        <svg class="w-8 h-8 text-primary-600 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M6 2v6h.01L6 8.01 10 12l-4 4 .01.01H6V22h12v-5.99h-.01L18 16l-4-4 4-3.99-.01-.01H18V2H6z"/>
+                        </svg>
+                        Wine Pairings
+                    </h3>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between p-4 border border-primary-100 rounded-lg hover:bg-primary-50 transition-organic">
+                            <div>
+                                <h4 class="font-semibold text-text-primary">Sula Sauvignon Blanc</h4>
+                                <p class="text-sm text-text-secondary">Perfect with spicy curries and street food</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-lg font-bold text-primary-600">₹1,200</span>
+                                <p class="text-xs text-text-secondary">750ml</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between p-4 border border-primary-100 rounded-lg hover:bg-primary-50 transition-organic">
+                            <div>
+                                <h4 class="font-semibold text-text-primary">Grover Zampa Rosé</h4>
+                                <p class="text-sm text-text-secondary">Complements tandoori dishes beautifully</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-lg font-bold text-primary-600">₹1,450</span>
+                                <p class="text-xs text-text-secondary">750ml</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between p-4 border border-primary-100 rounded-lg hover:bg-primary-50 transition-organic">
+                            <div>
+                                <h4 class="font-semibold text-text-primary">Fratelli Sangiovese</h4>
+                                <p class="text-sm text-text-secondary">Rich red wine for meat curries</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-lg font-bold text-primary-600">₹1,800</span>
+                                <p class="text-xs text-text-secondary">750ml</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lassi Varieties -->
+                <div class="bg-white rounded-xl shadow-warm p-8">
+                    <h3 class="font-playfair text-2xl font-bold text-text-primary mb-6 flex items-center">
+                        <svg class="w-8 h-8 text-accent-600 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                        Traditional Lassi
+                    </h3>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between p-4 border border-accent-100 rounded-lg hover:bg-accent-50 transition-organic">
+                            <div>
+                                <h4 class="font-semibold text-text-primary">Sweet Mango Lassi</h4>
+                                <p class="text-sm text-text-secondary">Creamy yogurt drink with fresh mango pulp</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-lg font-bold text-accent-600">₹125</span>
+                                <p class="text-xs text-text-secondary">300ml</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between p-4 border border-accent-100 rounded-lg hover:bg-accent-50 transition-organic">
+                            <div>
+                                <h4 class="font-semibold text-text-primary">Salted Mint Lassi</h4>
+                                <p class="text-sm text-text-secondary">Refreshing savory lassi with fresh mint</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-lg font-bold text-accent-600">₹95</span>
+                                <p class="text-xs text-text-secondary">300ml</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between p-4 border border-accent-100 rounded-lg hover:bg-accent-50 transition-organic">
+                            <div>
+                                <h4 class="font-semibold text-text-primary">Rose Petal Lassi</h4>
+                                <p class="text-sm text-text-secondary">Aromatic lassi with rose water and pistachios</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-lg font-bold text-accent-600">₹145</span>
+                                <p class="text-xs text-text-secondary">300ml</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between p-4 border border-accent-100 rounded-lg hover:bg-accent-50 transition-organic">
+                            <div>
+                                <h4 class="font-semibold text-text-primary">Bhang Lassi</h4>
+                                <p class="text-sm text-text-secondary">Traditional festival special (seasonal)</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-lg font-bold text-accent-600">₹185</span>
+                                <p class="text-xs text-text-secondary">300ml</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Brand Info -->
+                <div class="lg:col-span-2">
+                    <div class="flex items-center mb-6">
+                        <svg class="h-12 w-12" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="#D2691E" stroke="#8B4513" stroke-width="2"/>
+                            <text x="20" y="26" text-anchor="middle" class="fill-white font-playfair font-bold text-lg">KC</text>
+                        </svg>
+                        <div class="ml-4">
+                            <h3 class="font-playfair font-bold text-2xl text-primary-400">Kavin Cafe</h3>
+                            <p class="text-white/70">Tamil Cultural Dining Experience</p>
+                        </div>
+                    </div>
+                    <p class="text-white/80 mb-6 max-w-md leading-relaxed">
+                        Experience the soul of India through our authentic cuisine, cultural performances, and warm hospitality. Every dish tells a story, every visit creates memories.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="https://facebook.com/kavincafe" target="_blank" class="text-white/70 hover:text-primary-400 transition-organic">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com/kavincafecoimbatore" target="_blank" class="text-white/70 hover:text-primary-400 transition-organic">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="https://twitter.com/kavincafe" target="_blank" class="text-white/70 hover:text-primary-400 transition-organic">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-playfair font-semibold text-lg mb-6 text-primary-400">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="homepage.html" class="text-white/70 hover:text-white transition-organic">Home</a></li>
+                        <li><a href="reservation_portal.html" class="text-white/70 hover:text-white transition-organic">Reservations</a></li>
+                        <li><a href="cultural_events.html" class="text-white/70 hover:text-white transition-organic">Events</a></li>
+                        <li><a href="order_online.html" class="text-white/70 hover:text-white transition-organic">Order Online</a></li>
+                        <li><a href="private_dining.html" class="text-white/70 hover:text-white transition-organic">Private Dining</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-playfair font-semibold text-lg mb-6 text-primary-400">Visit Us</h4>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <svg class="w-5 h-5 text-primary-400 mr-3 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                            </svg>
+                            <div>
+                                <p class="text-white/80">Neelambur</p>
+                                <p class="text-white/80">Coimbatore - 641062</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-primary-400 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                            </svg>
+                            <p class="text-white/80">+91 86681 81801</p>
+                        </div>
+                        <div class="flex items-center">
+                            <svg class="w-5 h-5 text-primary-400 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                            </svg>
+                            <p class="text-white/80">hello@kavincafe.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-white/20 mt-12 pt-8 text-center">
+                <p class="text-white/60">© 2025 Kavin Cafe. All Rights Reserved. | Crafted with ❤️ for Tamil Food Lovers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Dish Details Modal -->
+    <div id="dish-modal" class="fixed inset-0 z-50 hidden bg-black/50 backdrop-blur-sm">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+                <div class="relative">
+                    <img id="modal-image" src alt class="w-full h-64 object-cover rounded-t-2xl" />
+                    <button onclick="closeDishModal()" class="absolute top-4 right-4 bg-white/90 hover:bg-white text-text-primary p-2 rounded-full transition-organic">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="p-8">
+                    <h2 id="modal-title" class="font-playfair text-3xl font-bold text-text-primary mb-4"></h2>
+                    <p id="modal-description" class="text-text-secondary mb-6 leading-relaxed"></p>
+                    
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div>
+                            <h4 class="font-semibold text-text-primary mb-2">Ingredients</h4>
+                            <ul id="modal-ingredients" class="text-sm text-text-secondary space-y-1"></ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-text-primary mb-2">Cultural Story</h4>
+                            <p id="modal-story" class="text-sm text-text-secondary"></p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between">
+                        <span id="modal-price" class="text-3xl font-bold text-primary-600"></span>
+                        <div class="flex gap-3">
+                            <button onclick="addToFavorites()" class="px-6 py-3 border border-primary-200 rounded-lg hover:bg-primary-50 transition-organic">
+                                Add to Favorites
+                            </button>
+                            <button onclick="addToCart()" class="px-6 py-3 bg-primary-600 hover:bg-primary-700 text-white rounded-lg font-semibold transition-organic">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        // Scroll to menu section
+        function scrollToMenu() {
+            document.getElementById('menu-section').scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+
+        // Filter functionality
+        function filterByRegion(region) {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const categories = document.querySelectorAll('.menu-category');
+            
+            // Update active filter button
+            filterBtns.forEach(btn => btn.classList.remove('active', 'bg-primary-600', 'text-white'));
+            event.target.classList.add('active', 'bg-primary-600', 'text-white');
+            
+            // Show/hide categories
+            categories.forEach(category => {
+                if (region === 'all' || category.dataset.region === region) {
+                    category.style.display = 'block';
+                } else {
+                    category.style.display = 'none';
+                }
+            });
+        }
+
+        function toggleDietaryFilter(dietary) {
+            const button = event.target;
+            const isActive = button.classList.contains('active');
+            
+            if (isActive) {
+                button.classList.remove('active', 'bg-success-600', 'text-white');
+            } else {
+                button.classList.add('active', 'bg-success-600', 'text-white');
+            }
+            
+            applyFilters();
+        }
+
+        function filterBySpice(level) {
+            const spiceFilters = document.querySelectorAll('.spice-filter');
+            spiceFilters.forEach(filter => filter.classList.remove('ring-2', 'ring-primary-500'));
+            event.target.classList.add('ring-2', 'ring-primary-500');
+            
+            applyFilters();
+        }
+
+        function clearSpiceFilter() {
+            const spiceFilters = document.querySelectorAll('.spice-filter');
+            spiceFilters.forEach(filter => filter.classList.remove('ring-2', 'ring-primary-500'));
+            applyFilters();
+        }
+
+        function applyFilters() {
+            const dishCards = document.querySelectorAll('.dish-card');
+            const activeDietary = Array.from(document.querySelectorAll('.dietary-filter.active')).map(btn => btn.textContent.toLowerCase());
+            const activeSpice = document.querySelector('.spice-filter.ring-2');
+            
+            dishCards.forEach(card => {
+                let show = true;
+                
+                // Check dietary filters
+                if (activeDietary.length > 0) {
+                    const cardDietary = card.dataset.dietary || '';
+                    const hasMatchingDietary = activeDietary.some(diet => cardDietary.includes(diet.replace('🌱 ', '').replace('🙏 ', '').replace('🌾 ', '')));
+                    if (!hasMatchingDietary) show = false;
+                }
+                
+                // Check spice filter
+                if (activeSpice) {
+                    const requiredSpice = activeSpice.dataset.spice;
+                    const cardSpice = card.dataset.spice;
+                    if (cardSpice !== requiredSpice) show = false;
+                }
+                
+                card.style.display = show ? 'block' : 'none';
+            });
+        }
+
+        // Search functionality
+        document.getElementById('menu-search').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            const dishCards = document.querySelectorAll('.dish-card');
+            
+            dishCards.forEach(card => {
+                const title = card.querySelector('h3').textContent.toLowerCase();
+                const description = card.querySelector('p').textContent.toLowerCase();
+                
+                if (title.includes(searchTerm) || description.includes(searchTerm)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+
+        // Build Your Feast functionality
+        let groupSize = 4;
+        let feastDietary = 'mixed';
+        let feastSpice = 'medium';
+
+        function adjustGroupSize(change) {
+            groupSize = Math.max(1, Math.min(20, groupSize + change));
+            document.getElementById('group-size').textContent = groupSize;
+            generateFeast();
+        }
+
+        function toggleFeastDietary(type) {
+            const buttons = document.querySelectorAll('.feast-dietary');
+            buttons.forEach(btn => btn.classList.remove('active', 'bg-primary-600', 'text-white'));
+            event.target.classList.add('active', 'bg-primary-600', 'text-white');
+            feastDietary = type;
+            generateFeast();
+        }
+
+        function setFeastSpice(level) {
+            const buttons = document.querySelectorAll('.feast-spice');
+            buttons.forEach(btn => btn.classList.remove('active', 'bg-warning-500', 'text-white'));
+            event.target.classList.add('active', 'bg-warning-500', 'text-white');
+            feastSpice = level;
+            generateFeast();
+        }
+
+        function generateFeast() {
+            // This would typically call an API to generate recommendations
+            // For now, we'll update the display with the current selections
+            const recommendations = document.getElementById('feast-recommendations');
+            const totalPrice = Math.floor(groupSize * 284);
+            const perPersonPrice = Math.floor(totalPrice / groupSize);
+            
+            recommendations.querySelector('.text-2xl.font-bold.text-primary-600').textContent = `₹${totalPrice.toLocaleString()}`;
+            recommendations.querySelector('.text-sm.text-text-secondary.mt-1').textContent = `₹${perPersonPrice} per person`;
+        }
+
+        function addFeastToCart() {
+            alert('Feast added to cart! Redirecting to order page...');
+            window.location.href = 'order_online.html';
+        }
+
+        // Dish details modal
+        const dishData = {
+            'butter-chicken-special': {
+                title: 'Royal Butter Chicken',
+                description: 'Our signature dish features tender chicken pieces marinated in yogurt and spices, cooked in a rich, creamy tomato-cashew gravy. This recipe has been perfected over three generations, combining traditional techniques with premium ingredients.',
+                ingredients: ['Chicken breast', 'Tomatoes', 'Cashews', 'Heavy cream', 'Butter', 'Garam masala', 'Fenugreek leaves'],
+                story: 'This dish originated in the royal kitchens of Delhi in the 1950s. Our version stays true to the original recipe while adding our own family touch.',
+                price: '₹485',
+                image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3'
+            },
+            'dal-makhani': {
+                title: 'Dal Makhani',
+                description: 'Slow-cooked black lentils and kidney beans simmered overnight in a rich tomato-butter gravy. This comfort food classic represents the heart of North Indian cuisine.',
+                ingredients: ['Black lentils', 'Kidney beans', 'Tomatoes', 'Butter', 'Cream', 'Ginger-garlic', 'Cumin'],
+                story: 'Invented in the 1950s at ITC Maurya, this dish has become synonymous with luxury dining across India.',
+                price: '₹325',
+                image: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?q=80&w=2017&auto=format&fit=crop&ixlib=rb-4.0.3'
+            }
+        };
+
+        function showDishDetails(dishId) {
+            const dish = dishData[dishId];
+            if (!dish) return;
+            
+            document.getElementById('modal-image').src = dish.image;
+            document.getElementById('modal-title').textContent = dish.title;
+            document.getElementById('modal-description').textContent = dish.description;
+            document.getElementById('modal-price').textContent = dish.price;
+            document.getElementById('modal-story').textContent = dish.story;
+            
+            const ingredientsList = document.getElementById('modal-ingredients');
+            ingredientsList.innerHTML = dish.ingredients.map(ingredient => `<li>• ${ingredient}</li>`).join('');
+            
+            document.getElementById('dish-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeDishModal() {
+            document.getElementById('dish-modal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Cart and favorites functionality
+        function addToCart(dishId) {
+            alert('Added to cart! Continue shopping or proceed to checkout.');
+        }
+
+        function addToFavorites(dishId) {
+            alert('Added to favorites! View your saved dishes in your profile.');
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('dish-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeDishModal();
+            }
+        });
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            generateFeast();
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout - Kavin Cafe | Secure Payment</title>
+    <meta name="description" content="Complete your order securely at Kavin Cafe. Multiple payment options including UPI, Cards, Net Banking, and Wallets." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Razorpay SDK -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body class="bg-background font-inter text-text-primary">
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-primary-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-10 w-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="#D2691E" stroke="#8B4513" stroke-width="2"/>
+                            <text x="20" y="26" text-anchor="middle" class="fill-white font-playfair font-bold text-lg">KC</text>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <h1 class="font-playfair font-bold text-xl text-primary-600">Kavin Cafe</h1>
+                        <p class="text-xs text-text-secondary">Secure Checkout</p>
+                    </div>
+                </div>
+
+                <!-- Back to Order -->
+                <a href="order_online.html" class="flex items-center text-text-secondary hover:text-primary-600 transition-organic">
+                    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
+                    </svg>
+                    Back to Menu
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Checkout Section -->
+    <section class="pt-24 pb-12 min-h-screen bg-gradient-to-br from-primary-50 to-accent-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Progress Steps -->
+            <div class="mb-8">
+                <div class="flex items-center justify-center space-x-4 md:space-x-8">
+                    <div class="flex items-center">
+                        <div class="w-8 h-8 bg-success-500 text-white rounded-full flex items-center justify-center text-sm font-semibold">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                            </svg>
+                        </div>
+                        <span class="ml-2 text-sm font-medium text-success-600 hidden sm:inline">Cart</span>
+                    </div>
+                    <div class="w-12 md:w-24 h-0.5 bg-success-500"></div>
+                    <div class="flex items-center">
+                        <div class="w-8 h-8 bg-primary-600 text-white rounded-full flex items-center justify-center text-sm font-semibold">2</div>
+                        <span class="ml-2 text-sm font-medium text-primary-600 hidden sm:inline">Checkout</span>
+                    </div>
+                    <div class="w-12 md:w-24 h-0.5 bg-primary-200"></div>
+                    <div class="flex items-center">
+                        <div class="w-8 h-8 bg-primary-100 text-text-secondary rounded-full flex items-center justify-center text-sm font-semibold">3</div>
+                        <span class="ml-2 text-sm font-medium text-text-secondary hidden sm:inline">Confirmation</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Left Column - Delivery & Payment Details -->
+                <div class="lg:col-span-2 space-y-6">
+                    <!-- Delivery Address -->
+                    <div class="bg-white rounded-xl shadow-warm p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <h2 class="font-playfair text-xl font-bold text-text-primary flex items-center">
+                                <svg class="w-6 h-6 text-primary-600 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                                </svg>
+                                Delivery Address
+                            </h2>
+                            <button class="text-primary-600 hover:text-primary-700 text-sm font-medium">+ Add New</button>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <!-- Saved Address -->
+                            <label class="flex items-start p-4 border-2 border-primary-500 bg-primary-50 rounded-lg cursor-pointer">
+                                <input type="radio" name="address" value="home" class="mt-1 text-primary-600 focus:ring-primary-500" checked />
+                                <div class="ml-3">
+                                    <div class="flex items-center">
+                                        <span class="font-semibold text-text-primary">Home</span>
+                                        <span class="ml-2 text-xs bg-primary-100 text-primary-600 px-2 py-0.5 rounded">Default</span>
+                                    </div>
+                                    <p class="text-text-secondary text-sm mt-1">A-42, Neelambur, Block A, Near Central Park</p>
+                                    <p class="text-text-secondary text-sm">Coimbatore - 641062</p>
+                                    <p class="text-text-secondary text-sm mt-1">📞 +91 86681 81801</p>
+                                </div>
+                            </label>
+
+                            <label class="flex items-start p-4 border border-primary-200 bg-white rounded-lg cursor-pointer hover:border-primary-400 transition-organic">
+                                <input type="radio" name="address" value="work" class="mt-1 text-primary-600 focus:ring-primary-500" />
+                                <div class="ml-3">
+                                    <span class="font-semibold text-text-primary">Work</span>
+                                    <p class="text-text-secondary text-sm mt-1">B-15, Nehru Place Commercial Complex</p>
+                                    <p class="text-text-secondary text-sm">Coimbatore - 641062</p>
+                                    <p class="text-text-secondary text-sm mt-1">📞 +91 86681 81801</p>
+                                </div>
+                            </label>
+                        </div>
+
+                        <!-- New Address Form (Hidden by default) -->
+                        <div id="new-address-form" class="hidden mt-4 p-4 border border-primary-200 rounded-lg">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-text-primary mb-1">Full Name</label>
+                                    <input type="text" class="w-full px-4 py-2 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500" placeholder="Enter your name" />
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-text-primary mb-1">Phone Number</label>
+                                    <input type="tel" class="w-full px-4 py-2 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500" placeholder="+91 XXXXX XXXXX" />
+                                </div>
+                                <div class="md:col-span-2">
+                                    <label class="block text-sm font-medium text-text-primary mb-1">Address Line 1</label>
+                                    <input type="text" class="w-full px-4 py-2 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500" placeholder="House/Flat No., Building Name" />
+                                </div>
+                                <div class="md:col-span-2">
+                                    <label class="block text-sm font-medium text-text-primary mb-1">Address Line 2</label>
+                                    <input type="text" class="w-full px-4 py-2 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500" placeholder="Street, Area, Landmark" />
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-text-primary mb-1">City</label>
+                                    <input type="text" class="w-full px-4 py-2 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500" value="Coimbatore" />
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-text-primary mb-1">Pincode</label>
+                                    <input type="text" class="w-full px-4 py-2 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500" placeholder="641062" />
+                                </div>
+                                <div class="md:col-span-2">
+                                    <label class="block text-sm font-medium text-text-primary mb-1">Address Type</label>
+                                    <div class="flex space-x-4">
+                                        <label class="flex items-center">
+                                            <input type="radio" name="address-type" value="home" class="text-primary-600" />
+                                            <span class="ml-2 text-sm">Home</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="radio" name="address-type" value="work" class="text-primary-600" />
+                                            <span class="ml-2 text-sm">Work</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="radio" name="address-type" value="other" class="text-primary-600" />
+                                            <span class="ml-2 text-sm">Other</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="mt-4 bg-primary-600 text-white px-6 py-2 rounded-lg hover:bg-primary-700 transition-organic">
+                                Save Address
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Delivery Time -->
+                    <div class="bg-white rounded-xl shadow-warm p-6">
+                        <h2 class="font-playfair text-xl font-bold text-text-primary flex items-center mb-4">
+                            <svg class="w-6 h-6 text-primary-600 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/>
+                                <path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+                            </svg>
+                            Delivery Time
+                        </h2>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                            <label class="flex flex-col items-center p-3 border-2 border-primary-500 bg-primary-50 rounded-lg cursor-pointer">
+                                <input type="radio" name="delivery-time" value="asap" class="sr-only" checked />
+                                <span class="text-2xl mb-1">🚀</span>
+                                <span class="font-semibold text-sm text-text-primary">ASAP</span>
+                                <span class="text-xs text-text-secondary">35-45 min</span>
+                            </label>
+                            <label class="flex flex-col items-center p-3 border border-primary-200 rounded-lg cursor-pointer hover:border-primary-400 transition-organic">
+                                <input type="radio" name="delivery-time" value="12pm" class="sr-only" />
+                                <span class="text-2xl mb-1">🕐</span>
+                                <span class="font-semibold text-sm text-text-primary">12:00 PM</span>
+                                <span class="text-xs text-text-secondary">Today</span>
+                            </label>
+                            <label class="flex flex-col items-center p-3 border border-primary-200 rounded-lg cursor-pointer hover:border-primary-400 transition-organic">
+                                <input type="radio" name="delivery-time" value="1pm" class="sr-only" />
+                                <span class="text-2xl mb-1">🕐</span>
+                                <span class="font-semibold text-sm text-text-primary">1:00 PM</span>
+                                <span class="text-xs text-text-secondary">Today</span>
+                            </label>
+                            <label class="flex flex-col items-center p-3 border border-primary-200 rounded-lg cursor-pointer hover:border-primary-400 transition-organic">
+                                <input type="radio" name="delivery-time" value="2pm" class="sr-only" />
+                                <span class="text-2xl mb-1">🕐</span>
+                                <span class="font-semibold text-sm text-text-primary">2:00 PM</span>
+                                <span class="text-xs text-text-secondary">Today</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Special Instructions -->
+                    <div class="bg-white rounded-xl shadow-warm p-6">
+                        <h2 class="font-playfair text-xl font-bold text-text-primary flex items-center mb-4">
+                            <svg class="w-6 h-6 text-primary-600 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/>
+                            </svg>
+                            Special Instructions
+                        </h2>
+                        <textarea class="w-full px-4 py-3 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 resize-none" rows="3" placeholder="Add any special instructions for the restaurant or delivery person (e.g., extra spicy, no onions, ring the doorbell twice)..."></textarea>
+                    </div>
+
+                    <!-- Payment Methods -->
+                    <div class="bg-white rounded-xl shadow-warm p-6">
+                        <h2 class="font-playfair text-xl font-bold text-text-primary flex items-center mb-4">
+                            <svg class="w-6 h-6 text-primary-600 mr-3" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z"/>
+                            </svg>
+                            Payment Method
+                        </h2>
+
+                        <div class="space-y-3">
+                            <!-- UPI -->
+                            <label class="flex items-center p-4 border-2 border-primary-500 bg-primary-50 rounded-lg cursor-pointer">
+                                <input type="radio" name="payment" value="upi" class="text-primary-600 focus:ring-primary-500" checked />
+                                <div class="ml-3 flex items-center flex-1">
+                                    <div class="flex items-center space-x-2">
+                                        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/UPI-Logo-vector.svg" alt="UPI" class="h-6" onerror="this.style.display='none'" />
+                                        <span class="font-medium text-text-primary">UPI</span>
+                                    </div>
+                                    <span class="ml-auto text-xs text-success-600 bg-success-50 px-2 py-1 rounded">Recommended</span>
+                                </div>
+                            </label>
+
+                            <!-- Cards -->
+                            <label class="flex items-center p-4 border border-primary-200 rounded-lg cursor-pointer hover:border-primary-400 transition-organic">
+                                <input type="radio" name="payment" value="card" class="text-primary-600 focus:ring-primary-500" />
+                                <div class="ml-3 flex items-center flex-1">
+                                    <div class="flex items-center space-x-2">
+                                        <svg class="w-8 h-5 text-primary-600" viewBox="0 0 50 30" fill="currentColor">
+                                            <rect width="50" height="30" rx="4" fill="#1A1F71"/>
+                                            <text x="25" y="20" text-anchor="middle" fill="white" font-size="12" font-weight="bold">VISA</text>
+                                        </svg>
+                                        <svg class="w-8 h-5" viewBox="0 0 50 30">
+                                            <rect width="50" height="30" rx="4" fill="#EB001B"/>
+                                            <circle cx="18" cy="15" r="10" fill="#EB001B"/>
+                                            <circle cx="32" cy="15" r="10" fill="#F79E1B"/>
+                                            <path d="M25 7c-2.5 2.2-4 5.3-4 8.5s1.5 6.3 4 8.5c2.5-2.2 4-5.3 4-8.5s-1.5-6.3-4-8.5z" fill="#FF5F00"/>
+                                        </svg>
+                                        <span class="font-medium text-text-primary">Credit / Debit Card</span>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <!-- Net Banking -->
+                            <label class="flex items-center p-4 border border-primary-200 rounded-lg cursor-pointer hover:border-primary-400 transition-organic">
+                                <input type="radio" name="payment" value="netbanking" class="text-primary-600 focus:ring-primary-500" />
+                                <div class="ml-3 flex items-center">
+                                    <svg class="w-6 h-6 text-primary-600 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M4 10h3v7H4zm6-4h3v11h-3zm6 6h3v5h-3z"/>
+                                    </svg>
+                                    <span class="font-medium text-text-primary">Net Banking</span>
+                                </div>
+                            </label>
+
+                            <!-- Wallets -->
+                            <label class="flex items-center p-4 border border-primary-200 rounded-lg cursor-pointer hover:border-primary-400 transition-organic">
+                                <input type="radio" name="payment" value="wallet" class="text-primary-600 focus:ring-primary-500" />
+                                <div class="ml-3 flex items-center flex-1">
+                                    <svg class="w-6 h-6 text-primary-600 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M21 18v1c0 1.1-.9 2-2 2H5c-1.11 0-2-.9-2-2V5c0-1.1.89-2 2-2h14c1.1 0 2 .9 2 2v1h-9c-1.11 0-2 .9-2 2v8c0 1.1.89 2 2 2h9zm-9-2h10V8H12v8zm4-2.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+                                    </svg>
+                                    <span class="font-medium text-text-primary">Wallets</span>
+                                    <div class="ml-auto flex items-center space-x-2 text-xs text-text-secondary">
+                                        <span>Paytm</span>
+                                        <span>•</span>
+                                        <span>PhonePe</span>
+                                        <span>•</span>
+                                        <span>Amazon Pay</span>
+                                    </div>
+                                </div>
+                            </label>
+
+                            <!-- Cash on Delivery -->
+                            <label class="flex items-center p-4 border border-primary-200 rounded-lg cursor-pointer hover:border-primary-400 transition-organic">
+                                <input type="radio" name="payment" value="cod" class="text-primary-600 focus:ring-primary-500" />
+                                <div class="ml-3 flex items-center flex-1">
+                                    <svg class="w-6 h-6 text-primary-600 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1.41 16.09V20h-2.67v-1.93c-1.71-.36-3.16-1.46-3.27-3.4h1.96c.1 1.05.82 1.87 2.65 1.87 1.96 0 2.4-.98 2.4-1.59 0-.83-.44-1.61-2.67-2.14-2.48-.6-4.18-1.62-4.18-3.67 0-1.72 1.39-2.84 3.11-3.21V4h2.67v1.95c1.86.45 2.79 1.86 2.85 3.39H14.3c-.05-1.11-.64-1.87-2.22-1.87-1.5 0-2.4.68-2.4 1.64 0 .84.65 1.39 2.67 1.91s4.18 1.39 4.18 3.91c-.01 1.83-1.38 2.83-3.12 3.16z"/>
+                                    </svg>
+                                    <span class="font-medium text-text-primary">Cash on Delivery</span>
+                                    <span class="ml-auto text-xs text-text-secondary">+ ₹20 handling fee</span>
+                                </div>
+                            </label>
+                        </div>
+
+                        <!-- Secure Payment Badge -->
+                        <div class="mt-4 flex items-center justify-center space-x-4 text-sm text-text-secondary">
+                            <div class="flex items-center">
+                                <svg class="w-4 h-4 text-success-500 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
+                                </svg>
+                                <span>100% Secure</span>
+                            </div>
+                            <div class="flex items-center">
+                                <svg class="w-4 h-4 text-success-500 mr-1" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/>
+                                </svg>
+                                <span>SSL Encrypted</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span>Powered by</span>
+                                <span class="font-bold text-primary-600 ml-1">Razorpay</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - Order Summary -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white rounded-xl shadow-warm p-6 sticky top-24">
+                        <h2 class="font-playfair text-xl font-bold text-text-primary mb-4">Order Summary</h2>
+                        
+                        <!-- Order Items (Dynamically loaded from cart) -->
+                        <div id="checkout-items" class="space-y-4 max-h-64 overflow-y-auto mb-4">
+                            <!-- Items will be loaded dynamically -->
+                        </div>
+
+                        <!-- Empty Cart Message -->
+                        <div id="empty-checkout" class="hidden text-center py-6">
+                            <svg class="w-12 h-12 mx-auto text-primary-200 mb-3" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
+                            </svg>
+                            <p class="text-text-secondary text-sm">Your cart is empty</p>
+                            <a href="order_online.html" class="inline-block mt-3 text-primary-600 hover:underline text-sm font-medium">Browse Menu →</a>
+                        </div>
+
+                        <!-- Coupon Code -->
+                        <div class="border-t border-primary-100 pt-4 mb-4">
+                            <div class="flex space-x-2">
+                                <input type="text" id="coupon-input" class="flex-1 px-4 py-2 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 text-sm" placeholder="Enter coupon code" />
+                                <button id="apply-coupon" class="bg-primary-100 text-primary-600 px-4 py-2 rounded-lg font-medium text-sm hover:bg-primary-200 transition-organic">
+                                    Apply
+                                </button>
+                            </div>
+                            <p id="coupon-message" class="text-xs mt-2 hidden"></p>
+                        </div>
+
+                        <!-- Bill Details -->
+                        <div class="border-t border-primary-100 pt-4 space-y-2">
+                            <div class="flex justify-between text-sm text-text-secondary">
+                                <span>Item Total</span>
+                                <span id="item-total">₹0</span>
+                            </div>
+                            <div class="flex justify-between text-sm text-text-secondary">
+                                <span>Delivery Fee</span>
+                                <span id="delivery-fee" class="text-success-600">FREE</span>
+                            </div>
+                            <div class="flex justify-between text-sm text-text-secondary">
+                                <span>GST (5%)</span>
+                                <span id="tax-amount">₹0</span>
+                            </div>
+                            <div id="discount-row" class="hidden flex justify-between text-sm text-success-600">
+                                <span>Discount</span>
+                                <span id="discount-amount">-₹0</span>
+                            </div>
+                            <div class="border-t border-primary-100 pt-2 flex justify-between font-bold text-lg">
+                                <span>Total</span>
+                                <span id="total-amount" class="text-primary-600">₹0</span>
+                            </div>
+                        </div>
+
+                        <!-- Savings Badge -->
+                        <div id="savings-badge" class="mt-4 bg-success-50 border border-success-200 rounded-lg p-3 text-center hidden">
+                            <p class="text-success-700 text-sm font-medium">🎉 Free delivery on orders above ₹500!</p>
+                        </div>
+
+                        <!-- Place Order Button -->
+                        <button id="pay-button" class="w-full mt-6 bg-primary-600 hover:bg-primary-700 text-white py-4 rounded-lg font-semibold text-lg transition-organic flex items-center justify-center space-x-2 disabled:opacity-50 disabled:cursor-not-allowed">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
+                            </svg>
+                            <span>Pay ₹0</span>
+                        </button>
+
+                        <!-- Terms -->
+                        <p class="text-xs text-text-secondary text-center mt-4">
+                            By placing this order, you agree to our 
+                            <a href="#" class="text-primary-600 hover:underline">Terms of Service</a> and 
+                            <a href="#" class="text-primary-600 hover:underline">Privacy Policy</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Success Modal -->
+    <div id="success-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 opacity-0 pointer-events-none transition-organic duration-300">
+        <div class="absolute inset-0 bg-black/50"></div>
+        <div class="relative bg-white rounded-2xl shadow-warm-lg max-w-md w-full p-8 text-center transform scale-95 transition-transform duration-300">
+            <div class="w-20 h-20 bg-success-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                <svg class="w-10 h-10 text-success-500" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                </svg>
+            </div>
+            <h2 class="font-playfair text-2xl font-bold text-text-primary mb-2">Order Placed Successfully!</h2>
+            <p class="text-text-secondary mb-4">Your order #KC2024001 has been confirmed.</p>
+            <div class="bg-primary-50 rounded-lg p-4 mb-6">
+                <p class="text-sm text-text-secondary">Estimated Delivery</p>
+                <p class="text-2xl font-bold text-primary-600">35-45 minutes</p>
+            </div>
+            <div class="space-y-3">
+                <a href="order_online.html" class="block w-full bg-primary-600 text-white py-3 rounded-lg font-semibold hover:bg-primary-700 transition-organic">
+                    Track Your Order
+                </a>
+                <a href="homepage.html" class="block w-full border border-primary-200 text-primary-600 py-3 rounded-lg font-semibold hover:bg-primary-50 transition-organic">
+                    Back to Home
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Processing Modal -->
+    <div id="payment-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 opacity-0 pointer-events-none transition-organic duration-300">
+        <div class="absolute inset-0 bg-black/50"></div>
+        <div class="relative bg-white rounded-2xl shadow-warm-lg max-w-md w-full p-8 text-center">
+            <div id="payment-processing" class="block">
+                <div class="w-16 h-16 border-4 border-primary-200 border-t-primary-600 rounded-full animate-spin mx-auto mb-6"></div>
+                <h3 class="font-playfair text-xl font-bold text-text-primary mb-2">Processing Payment</h3>
+                <p class="text-text-secondary">Please wait while we process your payment...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // ============================================
+        // CART LOADING FROM localStorage
+        // ============================================
+        
+        // Load cart from localStorage (shared with order_online.html)
+        let cart = JSON.parse(localStorage.getItem('kavinCafeCart')) || [];
+        
+        // Load and display cart items on page load
+        function loadCheckoutCart() {
+            const checkoutItemsContainer = document.getElementById('checkout-items');
+            const emptyCheckout = document.getElementById('empty-checkout');
+            const payButton = document.getElementById('pay-button');
+            const savingsBadge = document.getElementById('savings-badge');
+            
+            // Clear existing items
+            checkoutItemsContainer.innerHTML = '';
+            
+            if (cart.length === 0) {
+                // Show empty cart message
+                emptyCheckout.classList.remove('hidden');
+                payButton.disabled = true;
+                document.getElementById('item-total').textContent = '₹0';
+                document.getElementById('delivery-fee').textContent = '₹0';
+                document.getElementById('tax-amount').textContent = '₹0';
+                document.getElementById('total-amount').textContent = '₹0';
+                payButton.querySelector('span:last-child').textContent = 'Pay ₹0';
+                return;
+            }
+            
+            emptyCheckout.classList.add('hidden');
+            payButton.disabled = false;
+            
+            // Render each cart item
+            cart.forEach(item => {
+                const itemTotal = item.price * item.quantity;
+                const itemHTML = `
+                    <div class="flex items-start gap-3 p-3 bg-bg-tertiary rounded-xl">
+                        <img src="${item.img}" alt="${item.name}" class="w-16 h-16 rounded-lg object-cover">
+                        <div class="flex-1">
+                            <div class="flex items-start justify-between">
+                                <div>
+                                    <div class="flex items-center gap-2">
+                                        <span class="w-4 h-4 border-2 ${item.isVeg ? 'border-green-500' : 'border-red-500'} rounded-sm flex items-center justify-center">
+                                            <span class="w-2 h-2 ${item.isVeg ? 'bg-green-500' : 'bg-red-500'} rounded-full"></span>
+                                        </span>
+                                        <h4 class="font-medium text-text-primary text-sm">${item.name}</h4>
+                                    </div>
+                                    ${item.spice ? `<p class="text-xs text-text-secondary mt-0.5">${item.spice}</p>` : ''}
+                                </div>
+                                <button onclick="removeCheckoutItem('${item.id}')" class="text-text-secondary hover:text-red-400 transition-colors">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="flex items-center justify-between mt-2">
+                                <div class="flex items-center gap-2 bg-bg-secondary rounded-lg">
+                                    <button onclick="updateCheckoutQuantity('${item.id}', -1)" class="w-7 h-7 flex items-center justify-center text-text-secondary hover:text-accent-primary transition-colors">
+                                        <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 12H4"/>
+                                        </svg>
+                                    </button>
+                                    <span class="text-sm font-medium text-text-primary w-4 text-center">${item.quantity}</span>
+                                    <button onclick="updateCheckoutQuantity('${item.id}', 1)" class="w-7 h-7 flex items-center justify-center text-text-secondary hover:text-accent-primary transition-colors">
+                                        <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                                        </svg>
+                                    </button>
+                                </div>
+                                <span class="font-semibold text-accent-primary">₹${itemTotal}</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                checkoutItemsContainer.innerHTML += itemHTML;
+            });
+            
+            // Calculate totals
+            calculateCheckoutTotals();
+        }
+        
+        // Calculate and update totals
+        function calculateCheckoutTotals() {
+            const subtotal = cart.reduce((sum, item) => {
+                const itemPrice = parseInt(item.price) || 0;
+                const itemQty = parseInt(item.quantity) || 0;
+                return sum + (itemPrice * itemQty);
+            }, 0);
+            const deliveryFee = subtotal >= 500 ? 0 : 40;
+            const tax = Math.round(subtotal * 0.05);
+            const total = subtotal + deliveryFee + tax;
+            const savings = subtotal >= 500 ? 40 : 0;
+            
+            document.getElementById('item-total').textContent = `₹${subtotal}`;
+            document.getElementById('delivery-fee').textContent = deliveryFee === 0 ? 'FREE' : `₹${deliveryFee}`;
+            document.getElementById('tax-amount').textContent = `₹${tax}`;
+            document.getElementById('total-amount').textContent = `₹${total}`;
+            
+            const savingsBadge = document.getElementById('savings-badge');
+            if (savings > 0) {
+                savingsBadge.classList.remove('hidden');
+                savingsBadge.textContent = `🎉 You're saving ₹${savings} on delivery!`;
+            } else {
+                savingsBadge.classList.add('hidden');
+            }
+            
+            // Update pay button
+            const payButton = document.getElementById('pay-button');
+            payButton.querySelector('span:last-child').textContent = `Pay ₹${total}`;
+        }
+        
+        // Update item quantity
+        function updateCheckoutQuantity(itemId, change) {
+            const itemIndex = cart.findIndex(item => item.id === itemId);
+            if (itemIndex === -1) return;
+            
+            cart[itemIndex].quantity += change;
+            
+            if (cart[itemIndex].quantity <= 0) {
+                cart.splice(itemIndex, 1);
+            }
+            
+            localStorage.setItem('kavinCafeCart', JSON.stringify(cart));
+            loadCheckoutCart();
+        }
+        
+        // Remove item from cart
+        function removeCheckoutItem(itemId) {
+            cart = cart.filter(item => item.id !== itemId);
+            localStorage.setItem('kavinCafeCart', JSON.stringify(cart));
+            loadCheckoutCart();
+        }
+        
+        // Initialize cart on page load
+        document.addEventListener('DOMContentLoaded', loadCheckoutCart);
+        
+        // ============================================
+        // RAZORPAY CONFIGURATION
+        // ============================================
+        // TO GET YOUR RAZORPAY API KEY:
+        // 1. Go to https://dashboard.razorpay.com/signup
+        // 2. Create a free account
+        // 3. Go to Settings > API Keys
+        // 4. Generate Test/Live Key
+        // 5. Replace the key below with your Key ID
+        // ============================================
+        
+        // SET YOUR RAZORPAY KEY ID HERE (starts with rzp_test_ or rzp_live_)
+        const RAZORPAY_KEY = 'rzp_test_YOUR_KEY_ID'; // ⚠️ REPLACE THIS WITH YOUR KEY
+        
+        // ============================================
+        // Payment Integration
+        // ============================================
+        const payButton = document.getElementById('pay-button');
+        const successModal = document.getElementById('success-modal');
+        const paymentModal = document.getElementById('payment-modal');
+        
+        // Get selected payment method
+        function getSelectedPaymentMethod() {
+            const selected = document.querySelector('input[name="payment"]:checked');
+            return selected ? selected.value : 'upi';
+        }
+
+        // Get current total amount
+        function getCurrentTotal() {
+            const totalText = document.getElementById('total-amount').textContent;
+            return parseInt(totalText.replace(/[₹,]/g, '')) * 100; // Convert to paise
+        }
+
+        // Get total amount in rupees (for display)
+        function getCurrentTotalRupees() {
+            const totalText = document.getElementById('total-amount').textContent;
+            return parseInt(totalText.replace(/[₹,]/g, ''));
+        }
+
+        // Show payment processing modal
+        function showPaymentModal() {
+            paymentModal.classList.remove('opacity-0', 'pointer-events-none');
+        }
+
+        // Hide payment processing modal
+        function hidePaymentModal() {
+            paymentModal.classList.add('opacity-0', 'pointer-events-none');
+        }
+
+        // Generate unique order ID
+        function generateOrderId() {
+            return 'KC' + Date.now().toString(36).toUpperCase() + Math.random().toString(36).substring(2, 5).toUpperCase();
+        }
+
+        // Handle successful payment
+        function handlePaymentSuccess(response, orderId) {
+            hidePaymentModal();
+            
+            // Update success modal with order details
+            document.querySelector('#success-modal p.text-text-secondary').textContent = 
+                `Your order #${orderId} has been confirmed.`;
+            
+            // Store payment details (for production, send to backend)
+            console.log('Payment Successful!');
+            console.log('Payment ID:', response.razorpay_payment_id);
+            console.log('Order ID:', orderId);
+            
+            showSuccessModal();
+        }
+
+        // Handle COD order
+        function handleCODOrder() {
+            showPaymentModal();
+            
+            setTimeout(() => {
+                const orderId = generateOrderId();
+                document.querySelector('#success-modal p.text-text-secondary').textContent = 
+                    `Your order #${orderId} has been confirmed. Pay ₹${getCurrentTotalRupees() + 20} on delivery.`;
+                hidePaymentModal();
+                showSuccessModal();
+            }, 1500);
+        }
+
+        // Initialize Razorpay Payment
+        function initiatePayment() {
+            const paymentMethod = getSelectedPaymentMethod();
+            const orderId = generateOrderId();
+            
+            // Handle Cash on Delivery
+            if (paymentMethod === 'cod') {
+                handleCODOrder();
+                return;
+            }
+
+            // Check if Razorpay key is configured
+            if (RAZORPAY_KEY === 'rzp_test_YOUR_KEY_ID' || RAZORPAY_KEY.includes('YOUR_KEY')) {
+                alert('⚠️ Razorpay API Key not configured!\n\nTo enable real payments:\n1. Sign up at https://razorpay.com\n2. Get your API Key from Dashboard\n3. Replace RAZORPAY_KEY in checkout.html\n\nFor now, simulating payment...');
+                
+                // Demo simulation
+                showPaymentModal();
+                setTimeout(() => {
+                    handlePaymentSuccess({ razorpay_payment_id: 'demo_' + Date.now() }, orderId);
+                }, 2000);
+                return;
+            }
+
+            // Razorpay Configuration
+            const amount = getCurrentTotal();
+            
+            const options = {
+                key: RAZORPAY_KEY,
+                amount: amount,
+                currency: 'INR',
+                name: 'Kavin Cafe',
+                description: 'Order #' + orderId,
+                image: 'https://i.imgur.com/3g7nmJC.png', // Cafe logo
+                handler: function(response) {
+                    handlePaymentSuccess(response, orderId);
+                },
+                prefill: {
+                    name: '',
+                    email: '',
+                    contact: ''
+                },
+                notes: {
+                    order_id: orderId,
+                    address: 'Neelambur, Coimbatore'
+                },
+                theme: {
+                    color: '#D2691E',
+                    backdrop_color: 'rgba(0,0,0,0.6)'
+                },
+                modal: {
+                    ondismiss: function() {
+                        console.log('Payment cancelled by user');
+                    },
+                    escape: true,
+                    animation: true
+                }
+            };
+
+            // Configure payment method preference
+            const methodPreferences = {
+                upi: { upi: true, card: true, netbanking: true, wallet: true },
+                card: { card: true, upi: true, netbanking: true, wallet: true },
+                netbanking: { netbanking: true, upi: true, card: true, wallet: true },
+                wallet: { wallet: true, upi: true, card: true, netbanking: true }
+            };
+            
+            // Only set method preferences, don't restrict
+            if (methodPreferences[paymentMethod]) {
+                options.config = {
+                    display: {
+                        preferences: {
+                            show_default_blocks: true
+                        }
+                    }
+                };
+            }
+
+            try {
+                const razorpay = new Razorpay(options);
+                
+                razorpay.on('payment.failed', function(response) {
+                    hidePaymentModal();
+                    alert('Payment Failed!\n\nReason: ' + response.error.description + '\n\nPlease try again.');
+                    console.error('Payment failed:', response.error);
+                });
+                
+                razorpay.open();
+            } catch (error) {
+                console.error('Razorpay initialization error:', error);
+                alert('Payment gateway error. Please try again.');
+            }
+        }
+
+        function showSuccessModal() {
+            // Clear cart after successful payment
+            cart = [];
+            localStorage.removeItem('kavinCafeCart');
+            
+            successModal.classList.remove('opacity-0', 'pointer-events-none');
+            successModal.querySelector('.relative').classList.remove('scale-95');
+            successModal.querySelector('.relative').classList.add('scale-100');
+        }
+
+        payButton.addEventListener('click', initiatePayment);
+
+        // Payment method selection styling
+        const paymentRadios = document.querySelectorAll('input[name="payment"]');
+        paymentRadios.forEach(radio => {
+            radio.addEventListener('change', () => {
+                document.querySelectorAll('input[name="payment"]').forEach(r => {
+                    const label = r.closest('label');
+                    if (r.checked) {
+                        label.classList.add('border-primary-500', 'bg-primary-50');
+                        label.classList.remove('border-primary-200');
+                    } else {
+                        label.classList.remove('border-primary-500', 'bg-primary-50');
+                        label.classList.add('border-primary-200');
+                    }
+                });
+            });
+        });
+
+        // Delivery time selection styling
+        const timeRadios = document.querySelectorAll('input[name="delivery-time"]');
+        timeRadios.forEach(radio => {
+            radio.closest('label').addEventListener('click', () => {
+                document.querySelectorAll('input[name="delivery-time"]').forEach(r => {
+                    const label = r.closest('label');
+                    if (r === radio) {
+                        label.classList.add('border-primary-500', 'bg-primary-50');
+                        label.classList.remove('border-primary-200');
+                        r.checked = true;
+                    } else {
+                        label.classList.remove('border-primary-500', 'bg-primary-50');
+                        label.classList.add('border-primary-200');
+                    }
+                });
+            });
+        });
+
+        // Address selection styling
+        const addressRadios = document.querySelectorAll('input[name="address"]');
+        addressRadios.forEach(radio => {
+            radio.addEventListener('change', () => {
+                document.querySelectorAll('input[name="address"]').forEach(r => {
+                    const label = r.closest('label');
+                    if (r.checked) {
+                        label.classList.add('border-primary-500', 'bg-primary-50');
+                        label.classList.remove('border-primary-200');
+                    } else {
+                        label.classList.remove('border-primary-500', 'bg-primary-50');
+                        label.classList.add('border-primary-200');
+                    }
+                });
+            });
+        });
+
+        // Coupon code functionality
+        const couponInput = document.getElementById('coupon-input');
+        const applyCouponBtn = document.getElementById('apply-coupon');
+        const couponMessage = document.getElementById('coupon-message');
+        const discountRow = document.getElementById('discount-row');
+        const discountAmount = document.getElementById('discount-amount');
+        const totalAmount = document.getElementById('total-amount');
+        const payButtonText = payButton.querySelector('span');
+
+        const validCoupons = {
+            'WELCOME10': { discount: 100, type: 'flat', description: '₹100 off on first order' },
+            'KAVIN20': { discount: 20, type: 'percent', description: '20% off (max ₹200)' },
+            'FREEBITE': { discount: 50, type: 'flat', description: '₹50 off on all orders' }
+        };
+
+        applyCouponBtn.addEventListener('click', () => {
+            const code = couponInput.value.toUpperCase().trim();
+            
+            if (validCoupons[code]) {
+                const coupon = validCoupons[code];
+                let discountValue = 0;
+                
+                if (coupon.type === 'flat') {
+                    discountValue = coupon.discount;
+                } else if (coupon.type === 'percent') {
+                    discountValue = Math.min((980 * coupon.discount / 100), 200);
+                }
+                
+                discountAmount.textContent = `-₹${discountValue}`;
+                discountRow.classList.remove('hidden');
+                discountRow.classList.add('flex');
+                
+                const newTotal = 1060 - discountValue;
+                totalAmount.textContent = `₹${newTotal.toLocaleString()}`;
+                payButtonText.textContent = `Pay ₹${newTotal.toLocaleString()}`;
+                
+                couponMessage.textContent = `✅ ${coupon.description}`;
+                couponMessage.classList.remove('hidden', 'text-error-500');
+                couponMessage.classList.add('text-success-600');
+                
+                couponInput.disabled = true;
+                applyCouponBtn.textContent = 'Applied';
+                applyCouponBtn.disabled = true;
+            } else if (code) {
+                couponMessage.textContent = '❌ Invalid coupon code';
+                couponMessage.classList.remove('hidden', 'text-success-600');
+                couponMessage.classList.add('text-error-500');
+            }
+        });
+
+        // Add new address toggle
+        document.querySelector('button[class*="Add New"]')?.addEventListener('click', () => {
+            const form = document.getElementById('new-address-form');
+            form.classList.toggle('hidden');
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
